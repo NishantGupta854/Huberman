@@ -1,0 +1,3078 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "sleep",
+      "label": "Sleep & Circadian Biology",
+      "shortLabel": "Sleep",
+      "color": "#8FA8FF"
+    },
+    {
+      "id": "focus",
+      "label": "Focus & Dopamine",
+      "shortLabel": "Focus",
+      "color": "#FFC24B"
+    },
+    {
+      "id": "fitness",
+      "label": "Fitness & Hypertrophy",
+      "shortLabel": "Fitness",
+      "color": "#FF7A5C"
+    },
+    {
+      "id": "supplements",
+      "label": "Supplements & Nutrition",
+      "shortLabel": "Supplements",
+      "color": "#5FD6A0"
+    },
+    {
+      "id": "mental",
+      "label": "Mental Health & Stress Relief",
+      "shortLabel": "Mental Health",
+      "color": "#E58BE8"
+    }
+  ],
+  "episodes": {
+    "sleep2": {
+      "title": "Master Your Sleep & Be More Alert When Awake",
+      "number": 2,
+      "youtubeId": "nm1TxQj9IsQ",
+      "published": "2021-01-11",
+      "durationSeconds": 4925
+    },
+    "sleep3": {
+      "title": "Using Science to Optimize Sleep, Learning & Metabolism",
+      "number": 3,
+      "youtubeId": "nwSkFq4tyC0",
+      "published": "2021-01-18",
+      "durationSeconds": 6086
+    },
+    "jet": {
+      "title": "How to Defeat Jet Lag, Shift Work & Sleeplessness",
+      "number": 4,
+      "youtubeId": "NAATB55oxeQ",
+      "published": "2021-01-25",
+      "durationSeconds": 6655
+    },
+    "plast": {
+      "title": "How to Focus to Change Your Brain",
+      "number": 6,
+      "youtubeId": "LG53Vxum0as",
+      "published": "2021-02-08",
+      "durationSeconds": 5383
+    },
+    "stress": {
+      "title": "Tools for Managing Stress & Anxiety",
+      "number": 10,
+      "youtubeId": "ntfcfJ28eiU",
+      "published": "2021-03-08",
+      "durationSeconds": 5904
+    },
+    "mood": {
+      "title": "How Foods and Nutrients Control Our Moods",
+      "number": 11,
+      "youtubeId": "XfURDjegrAw",
+      "published": "2021-03-15",
+      "durationSeconds": 6247
+    },
+    "muscle": {
+      "title": "Science of Muscle Growth, Increasing Strength & Muscular Recovery",
+      "number": 22,
+      "youtubeId": "XLr2RKoD-oY",
+      "published": "2021-05-31",
+      "durationSeconds": 7460
+    },
+    "endur": {
+      "title": "How to Build Endurance in Your Brain & Body",
+      "number": 23,
+      "youtubeId": "VQLU7gpk_X8",
+      "published": "2021-06-07",
+      "durationSeconds": 7530
+    },
+    "vision": {
+      "title": "The Science of Vision, Eye Health & Seeing Better",
+      "number": 24,
+      "youtubeId": "ObtW353d5i0",
+      "published": "2021-06-14",
+      "durationSeconds": 6578
+    },
+    "adhd": {
+      "title": "ADHD & How Anyone Can Improve Their Focus",
+      "number": 37,
+      "youtubeId": "hFL6qRIJZ_Y",
+      "published": "2021-09-13",
+      "durationSeconds": 8281
+    },
+    "dop": {
+      "title": "Controlling Your Dopamine For Motivation, Focus & Satisfaction",
+      "number": 39,
+      "youtubeId": "QmOF0crdyRU",
+      "published": "2021-09-27",
+      "durationSeconds": 8191
+    },
+    "fast": {
+      "title": "Effects of Fasting & Time Restricted Eating on Fat Loss & Health",
+      "number": 41,
+      "youtubeId": "9tRohh0gErM",
+      "published": "2021-10-11",
+      "durationSeconds": 8767
+    },
+    "nutr": {
+      "title": "Nutrients For Brain Health & Performance",
+      "number": 42,
+      "youtubeId": "E7W4OQfJWdw",
+      "published": "2021-10-18",
+      "durationSeconds": 6079
+    },
+    "grat": {
+      "title": "The Science of Gratitude & How to Build a Gratitude Practice",
+      "number": 47,
+      "youtubeId": "KVjfFN89qvQ",
+      "published": "2021-11-22",
+      "durationSeconds": 5157
+    },
+    "habit": {
+      "title": "The Science of Making & Breaking Habits",
+      "number": 53,
+      "youtubeId": "Wcs2PFz5q6g",
+      "published": "2022-01-03",
+      "durationSeconds": 6638
+    },
+    "hyp": {
+      "title": "Using Hypnosis to Enhance Health & Performance with Dr. David Spiegel",
+      "number": 60,
+      "youtubeId": "PctD-ki8dCc",
+      "published": "2022-02-21",
+      "durationSeconds": 6761
+    },
+    "gut": {
+      "title": "How to Enhance Your Gut Microbiome for Brain & Overall Health",
+      "number": 61,
+      "youtubeId": "15R2pMqU2ok",
+      "published": "2022-02-28",
+      "durationSeconds": 6734
+    },
+    "galpin": {
+      "title": "Dr. Andy Galpin: How to Build Strength, Muscle Size & Endurance",
+      "number": 65,
+      "youtubeId": "IAnhFUUCq6c",
+      "published": "2022-03-28",
+      "durationSeconds": 12688
+    },
+    "cold": {
+      "title": "Using Deliberate Cold Exposure for Health and Performance",
+      "number": 66,
+      "youtubeId": "pq6WHJzOkno",
+      "published": "2022-04-04",
+      "durationSeconds": 8109
+    },
+    "heat": {
+      "title": "The Science & Health Benefits of Deliberate Heat Exposure",
+      "number": 69,
+      "youtubeId": "EQ3GjpGq5Y8",
+      "published": "2022-04-25",
+      "durationSeconds": 6790
+    },
+    "sleeptk": {
+      "title": "Sleep Toolkit: Tools for Optimizing Sleep & Sleep-Wake Timing",
+      "number": 84,
+      "youtubeId": "h2aWYjSA1Jc",
+      "published": "2022-08-08",
+      "durationSeconds": 6114
+    },
+    "alc": {
+      "title": "What Alcohol Does to Your Body, Brain & Health",
+      "number": 86,
+      "youtubeId": "DkS1pkKpILY",
+      "published": "2022-08-22",
+      "durationSeconds": 7262
+    },
+    "focus": {
+      "title": "Focus Toolkit: Tools to Improve Your Focus & Concentration",
+      "number": 88,
+      "youtubeId": "yb5zpo5WDG4",
+      "published": "2022-09-05",
+      "durationSeconds": 6691
+    },
+    "fit": {
+      "title": "Fitness Toolkit: Protocol & Tools to Optimize Physical Health",
+      "number": 94,
+      "youtubeId": "q1Ss8sTbFBY",
+      "published": "2022-10-17",
+      "durationSeconds": 7070
+    },
+    "happy": {
+      "title": "Science-Based Tools for Increasing Happiness",
+      "number": 98,
+      "youtubeId": "LTGGyQS1fZE",
+      "published": "2022-11-14",
+      "durationSeconds": 8624
+    },
+    "caf": {
+      "title": "Using Caffeine to Optimize Mental & Physical Performance",
+      "number": 101,
+      "youtubeId": "iw97uvIge7c",
+      "published": "2022-12-05",
+      "durationSeconds": 8555
+    },
+    "supp": {
+      "title": "Developing a Rational Approach to Supplementation for Health & Performance",
+      "number": null,
+      "youtubeId": "tLS6t3FVOTI",
+      "published": "2023-01-09",
+      "durationSeconds": 7247
+    },
+    "gstr": {
+      "title": "Dr. Andy Galpin: Optimal Protocols to Build Strength & Grow Muscles",
+      "number": null,
+      "youtubeId": "CyDLbrZK75U",
+      "published": "2023-01-25",
+      "durationSeconds": 16763
+    },
+    "gend": {
+      "title": "Dr. Andy Galpin: How to Build Physical Endurance & Lose Fat",
+      "number": null,
+      "youtubeId": "oNkDA2F7CjM",
+      "published": "2023-02-01",
+      "durationSeconds": 13732
+    },
+    "gnut": {
+      "title": "Dr. Andy Galpin: Optimal Nutrition & Supplementation for Fitness",
+      "number": null,
+      "youtubeId": "q37ARYnRDGc",
+      "published": "2023-02-22",
+      "durationSeconds": 11133
+    },
+    "breath": {
+      "title": "How to Breathe Correctly for Optimal Health, Mood, Learning & Performance",
+      "number": null,
+      "youtubeId": "x4m_PdFbu-s",
+      "published": "2023-02-20",
+      "durationSeconds": 8329
+    },
+    "tools": {
+      "title": "Science-Supported Tools to Accelerate Your Fitness Goals",
+      "number": null,
+      "youtubeId": "LYYyQcAJZfk",
+      "published": "2023-07-03",
+      "durationSeconds": 5740
+    },
+    "mental": {
+      "title": "Mental Health Toolkit: Tools to Bolster Your Mood & Mental Health",
+      "number": null,
+      "youtubeId": "CJIXbibQ0jI",
+      "published": "2023-10-30",
+      "durationSeconds": 7451
+    },
+    "journal": {
+      "title": "A Science-Supported Journaling Protocol to Improve Mental & Physical Health",
+      "number": null,
+      "youtubeId": "wAZn9dF3XTo",
+      "published": "2023-11-20",
+      "durationSeconds": 5901
+    },
+    "cort": {
+      "title": "How to Control Your Cortisol & Overcome Burnout",
+      "number": null,
+      "youtubeId": "Ibj1k3IZTNU",
+      "published": "2025-08-04",
+      "durationSeconds": 8176
+    },
+    "bond": {
+      "title": "Science of Social Bonding in Family, Friendship & Romantic Love",
+      "number": 51,
+      "youtubeId": "RgAcOqVRfYA",
+      "published": "2021-12-20",
+      "durationSeconds": 5602
+    }
+  },
+  "nodes": [
+    {
+      "id": "sleep-quality",
+      "label": "Sleep Quality",
+      "category": "sleep",
+      "kind": "concept",
+      "daily": true,
+      "hub": true,
+      "summary": "The foundation the rest of the map leans on. Good sleep supports mood, hormones, learning, immunity and recovery.",
+      "scienceRationale": "Sleep pressure builds as adenosine accumulates while you are awake, and the circadian clock decides when that pressure turns into sleep. Most sleep tools work by nudging one of those two systems using light, temperature, food, movement or caffeine timing.",
+      "actionableProtocol": "Set the day up with light, movement and caffeine timing, then keep evenings dim and the bedroom cool.",
+      "actionPlan": {
+        "timing": "All day, across three windows: morning, afternoon, evening",
+        "dosage": "Enough sleep to feel alert through the day",
+        "frequency": "Nightly",
+        "steps": [
+          "Morning: get outdoor light and move your body.",
+          "Afternoon: stop caffeine early and keep any nap under 90 minutes.",
+          "Evening: dim the lights, cool the room and keep a steady bedtime."
+        ]
+      },
+      "keywords": [
+        "insomnia",
+        "rest",
+        "deep sleep",
+        "rem"
+      ],
+      "episodes": [
+        {
+          "episodeId": "sleeptk",
+          "startSeconds": 5858,
+          "chapter": "Behavioral Tools for 3 Daily Critical Periods",
+          "clipSummary": "A recap of behaviors for the three critical periods of the day."
+        },
+        {
+          "episodeId": "sleep2",
+          "startSeconds": 210,
+          "chapter": "What Is Sleep Really For?",
+          "clipSummary": "What sleep is for and why it matters."
+        }
+      ],
+      "relatedNodes": [
+        "morning-sunlight",
+        "magnesium-threonate",
+        "consistent-schedule",
+        "cool-bedroom",
+        "dim-evening-light",
+        "caffeine-cutoff",
+        "limit-alcohol",
+        "circadian-rhythm",
+        "apigenin",
+        "theanine",
+        "nsdr",
+        "melatonin-caution",
+        "neuroplasticity",
+        "resistance-training",
+        "time-restricted-eating",
+        "stress-regulation",
+        "cyclic-sighing",
+        "self-hypnosis"
+      ]
+    },
+    {
+      "id": "circadian-rhythm",
+      "label": "Circadian Rhythm",
+      "category": "sleep",
+      "kind": "concept",
+      "daily": true,
+      "hub": true,
+      "summary": "Your internal clock of roughly 24 hours, which times alertness, body temperature, hormones and sleep.",
+      "scienceRationale": "Light-sensitive cells in the eye signal a master clock in the brain, which then synchronizes the rest of the body. Exercise, meals and temperature also shift that clock, but light is the strongest input.",
+      "actionableProtocol": "Anchor the clock with bright light early, dim light late and regular meal and exercise times.",
+      "actionPlan": {
+        "timing": "Strongest effects around waking and late evening",
+        "dosage": "Not applicable",
+        "frequency": "Daily",
+        "steps": [
+          "Pick a wake time you can hold most days.",
+          "Pair it with outdoor light and movement.",
+          "Keep the last hours of the day dim."
+        ]
+      },
+      "keywords": [
+        "body clock",
+        "biological clock",
+        "cortisol"
+      ],
+      "episodes": [
+        {
+          "episodeId": "sleeptk",
+          "startSeconds": 504,
+          "chapter": "Factors to Control Circadian Rhythm & Sleep",
+          "clipSummary": "The main factors that control circadian rhythm and sleep."
+        },
+        {
+          "episodeId": "jet",
+          "startSeconds": 915,
+          "chapter": "Keeping your biological clock set",
+          "clipSummary": "How to keep the biological clock set."
+        }
+      ],
+      "relatedNodes": [
+        "morning-sunlight",
+        "sunset-light",
+        "temperature-minimum",
+        "time-restricted-eating",
+        "consistent-schedule",
+        "dim-evening-light",
+        "sleep-quality"
+      ]
+    },
+    {
+      "id": "morning-sunlight",
+      "label": "Morning Sunlight",
+      "category": "sleep",
+      "kind": "protocol",
+      "daily": true,
+      "hub": false,
+      "summary": "Outdoor light in your eyes soon after waking. It is the most repeated protocol on the show.",
+      "scienceRationale": "Early light triggers a healthy morning rise in cortisol that supports alertness, and it starts a timer that helps you feel sleepy later that night. Outdoor light is far brighter than indoor light, even under cloud.",
+      "actionableProtocol": "5 to 10 minutes on clear days, 20 to 30 when overcast, within an hour of waking.",
+      "actionPlan": {
+        "timing": "Within the first hour after waking",
+        "dosage": "About 5 min clear, 10 min cloudy, 20 to 30 min heavily overcast",
+        "frequency": "Daily",
+        "steps": [
+          "Go outside. Windows and windshields cut the effect.",
+          "Skip sunglasses for this one. Glasses and contacts are fine.",
+          "Face toward the light without staring at the sun.",
+          "If you wake before sunrise, use bright indoor light, then go out once the sun is up."
+        ]
+      },
+      "caution": "Never look directly at the sun or at any light that is painful to view.",
+      "keywords": [
+        "light viewing",
+        "sunlight",
+        "sun",
+        "cortisol",
+        "morning routine"
+      ],
+      "episodes": [
+        {
+          "episodeId": "sleeptk",
+          "startSeconds": 910,
+          "chapter": "Morning Tool: Morning Sunlight Viewing, Cortisol",
+          "clipSummary": "Morning sunlight viewing and the cortisol response."
+        },
+        {
+          "episodeId": "sleeptk",
+          "startSeconds": 1244,
+          "chapter": "Morning Sunlight: Circadian Rhythm, Artificial Lights, Cloudy Days",
+          "clipSummary": "Cloudy days, artificial light and timing."
+        },
+        {
+          "episodeId": "cort",
+          "startSeconds": 1722,
+          "chapter": "Bright Light & Cortisol Release, Tool: Increase Morning Cortisol & Sunlight",
+          "clipSummary": "Bright light and the morning cortisol rise."
+        }
+      ],
+      "relatedNodes": [
+        "circadian-rhythm",
+        "delayed-caffeine",
+        "sleep-quality",
+        "dopamine-baseline",
+        "sunset-light",
+        "temperature-minimum",
+        "cold-exposure",
+        "electrolytes"
+      ]
+    },
+    {
+      "id": "sunset-light",
+      "label": "Late Afternoon Light",
+      "category": "sleep",
+      "kind": "protocol",
+      "daily": true,
+      "hub": false,
+      "summary": "A second dose of outdoor light as the sun gets low, which acts as a bookend to the morning.",
+      "scienceRationale": "The yellow, blue and orange contrast of low sun tells the brain that evening is coming. Huberman also describes it as partial protection against the effects of bright light later at night.",
+      "actionableProtocol": "Step outside for a few minutes as the sun gets low.",
+      "actionPlan": {
+        "timing": "Late afternoon to sunset",
+        "dosage": "About 5 to 10 min",
+        "frequency": "Daily when possible",
+        "steps": [
+          "Head outside before the sun sets.",
+          "Look toward the horizon without staring at the sun.",
+          "Combine it with a walk to make it stick."
+        ]
+      },
+      "keywords": [
+        "sunset",
+        "light viewing",
+        "evening"
+      ],
+      "episodes": [
+        {
+          "episodeId": "sleeptk",
+          "startSeconds": 3119,
+          "chapter": "Afternoon Tools: Viewing Sunlight in Late Afternoon, Evening Light",
+          "clipSummary": "Viewing sunlight in late afternoon and evening light."
+        },
+        {
+          "episodeId": "sleep2",
+          "startSeconds": 2520,
+          "chapter": "The Power of Sunset",
+          "clipSummary": "The power of sunset."
+        }
+      ],
+      "relatedNodes": [
+        "dim-evening-light",
+        "optic-flow-walk",
+        "circadian-rhythm",
+        "morning-sunlight"
+      ]
+    },
+    {
+      "id": "dim-evening-light",
+      "label": "Dim Evening Light",
+      "category": "sleep",
+      "kind": "protocol",
+      "daily": true,
+      "hub": false,
+      "summary": "Keep bright light, especially overhead light, out of your eyes late at night.",
+      "scienceRationale": "The eye becomes more sensitive to light as the day goes on. Bright light late at night suppresses melatonin and can shift the clock later. Overhead light has an outsized effect because of where the light-sensing cells sit in the eye.",
+      "actionableProtocol": "Avoid bright light of any color from about 10 p.m. to 4 a.m.",
+      "actionPlan": {
+        "timing": "About 10 p.m. to 4 a.m.",
+        "dosage": "As dim as you can safely manage",
+        "frequency": "Nightly",
+        "steps": [
+          "Switch off overhead lights after dinner.",
+          "Use low lamps or candlelight.",
+          "Dim your screens or put them away."
+        ]
+      },
+      "keywords": [
+        "blue light",
+        "screens",
+        "phone",
+        "night"
+      ],
+      "episodes": [
+        {
+          "episodeId": "sleeptk",
+          "startSeconds": 3405,
+          "chapter": "Evening/Night Tools: Overhead Artificial Lights, Light Sensitivity",
+          "clipSummary": "Overhead lights and light sensitivity at night."
+        },
+        {
+          "episodeId": "dop",
+          "startSeconds": 7520,
+          "chapter": "Tool 12 Avoiding Melatonin Supplementation, & Avoiding Light 10pm-4am",
+          "clipSummary": "Avoiding light from 10 p.m. to 4 a.m."
+        },
+        {
+          "episodeId": "cort",
+          "startSeconds": 4470,
+          "chapter": "Lower Evening Cortisol, Tools: Dim Lights, Light Color",
+          "clipSummary": "Dim light and lower evening cortisol."
+        }
+      ],
+      "relatedNodes": [
+        "dopamine-baseline",
+        "sleep-quality",
+        "circadian-rhythm",
+        "sunset-light",
+        "melatonin-caution"
+      ]
+    },
+    {
+      "id": "cool-bedroom",
+      "label": "Cool Bedroom & Hot Bath",
+      "category": "sleep",
+      "kind": "protocol",
+      "daily": true,
+      "hub": false,
+      "summary": "Help your core temperature fall by 1 to 3 degrees, which makes it easier to fall and stay asleep.",
+      "scienceRationale": "Core temperature needs to drop for sleep to begin. A hot bath or sauna in the evening triggers a rebound cooling effect afterward, and a cool room keeps the process going.",
+      "actionableProtocol": "Warm up in the evening, then sleep in a cool room with layers you can push off.",
+      "actionPlan": {
+        "timing": "Hot bath in the evening, cool room all night",
+        "dosage": "Up to 20 to 30 min of heat",
+        "frequency": "Nightly (bath optional)",
+        "steps": [
+          "Take a hot bath, shower or sauna in the evening.",
+          "Lower the bedroom temperature or run a fan.",
+          "Layer blankets so a hand or foot can cool you down."
+        ]
+      },
+      "keywords": [
+        "temperature",
+        "hot shower",
+        "bath"
+      ],
+      "episodes": [
+        {
+          "episodeId": "sleeptk",
+          "startSeconds": 3880,
+          "chapter": "Evening Tools: Hot Bath/Sauna, Temperature & Sleeping Environment",
+          "clipSummary": "Hot baths, sauna and the sleeping environment."
+        },
+        {
+          "episodeId": "sleep3",
+          "startSeconds": 4115,
+          "chapter": "Temperature",
+          "clipSummary": "Temperature and sleep."
+        }
+      ],
+      "relatedNodes": [
+        "sauna",
+        "sleep-quality"
+      ]
+    },
+    {
+      "id": "consistent-schedule",
+      "label": "Consistent Sleep Schedule",
+      "category": "sleep",
+      "kind": "protocol",
+      "daily": true,
+      "hub": false,
+      "summary": "Hold your wake time steady, including on weekends.",
+      "scienceRationale": "Large swings in wake time disturb the structure of sleep and shift the clock, much like a small dose of jet lag.",
+      "actionableProtocol": "Keep sleep and wake times within about an hour of normal.",
+      "actionPlan": {
+        "timing": "Bedtime and wake time",
+        "dosage": "Plus or minus 1 hour",
+        "frequency": "Daily, weekends included",
+        "steps": [
+          "Choose a realistic wake time.",
+          "After a late night, sleep in by an hour at most.",
+          "Use a short nap or NSDR to make up the difference."
+        ]
+      },
+      "keywords": [
+        "weekend",
+        "bedtime",
+        "wake up",
+        "nap"
+      ],
+      "episodes": [
+        {
+          "episodeId": "sleeptk",
+          "startSeconds": 5300,
+          "chapter": "Sleep Schedule Consistency, Weekends, Compensatory Sleep & Caffeine",
+          "clipSummary": "Schedule consistency, weekends and compensatory sleep."
+        }
+      ],
+      "relatedNodes": [
+        "nsdr",
+        "sleep-quality",
+        "circadian-rhythm"
+      ]
+    },
+    {
+      "id": "temperature-minimum",
+      "label": "Temperature Minimum & Jet Lag",
+      "category": "sleep",
+      "kind": "protocol",
+      "daily": false,
+      "hub": false,
+      "summary": "A clock time, not a temperature. It is the reference point for shifting your schedule on purpose.",
+      "scienceRationale": "Body temperature is lowest about two hours before your usual wake time. Light, exercise and caffeine before that point delay the clock. The same inputs just after it advance the clock.",
+      "actionableProtocol": "Find your usual wake time, subtract two hours, then place light before or after that point.",
+      "actionPlan": {
+        "timing": "Around 2 hours before your usual wake time",
+        "dosage": "Light and movement in the 2 to 4 hours on either side",
+        "frequency": "Only when shifting your schedule",
+        "steps": [
+          "Average your last few wake times and subtract two hours.",
+          "To shift earlier, get light and exercise in the hours just after it.",
+          "To shift later, get light and exercise in the hours before it."
+        ]
+      },
+      "keywords": [
+        "travel",
+        "shift work",
+        "time zone",
+        "jet lag"
+      ],
+      "episodes": [
+        {
+          "episodeId": "sleeptk",
+          "startSeconds": 5474,
+          "chapter": "Tools: Temperature Minimum & Jet Lag, Shift Work & Red Lights",
+          "clipSummary": "Temperature minimum, jet lag and shift work."
+        },
+        {
+          "episodeId": "jet",
+          "startSeconds": 1861,
+          "chapter": "Your Temperature Minimum",
+          "clipSummary": "How to find your temperature minimum."
+        }
+      ],
+      "relatedNodes": [
+        "morning-sunlight",
+        "circadian-rhythm",
+        "melatonin-caution"
+      ]
+    },
+    {
+      "id": "caffeine-cutoff",
+      "label": "Caffeine Cutoff",
+      "category": "sleep",
+      "kind": "protocol",
+      "daily": true,
+      "hub": false,
+      "summary": "Stop caffeine early enough that it clears before bed.",
+      "scienceRationale": "Caffeine blocks the receptors that sense sleep pressure. About a quarter of a dose can still be active 12 hours later, which can reduce deep sleep even in people who fall asleep easily.",
+      "actionableProtocol": "Avoid caffeine in the 8 to 12 hours before bed.",
+      "actionPlan": {
+        "timing": "8 to 12 hours before sleep",
+        "dosage": "Zero after your cutoff",
+        "frequency": "Daily",
+        "steps": [
+          "Count back 10 hours from bedtime.",
+          "Treat that as your last caffeine of the day.",
+          "For an afternoon dip, try NSDR or a short walk."
+        ]
+      },
+      "keywords": [
+        "coffee",
+        "caffeine",
+        "tea",
+        "afternoon"
+      ],
+      "episodes": [
+        {
+          "episodeId": "caf",
+          "startSeconds": 5261,
+          "chapter": "Afternoon Caffeine & Sleep",
+          "clipSummary": "Afternoon caffeine and its effect on sleep."
+        },
+        {
+          "episodeId": "sleep2",
+          "startSeconds": 540,
+          "chapter": "Caffeine: Devil & Angel",
+          "clipSummary": "Caffeine as devil and angel."
+        }
+      ],
+      "relatedNodes": [
+        "delayed-caffeine",
+        "nsdr",
+        "sleep-quality",
+        "theanine"
+      ]
+    },
+    {
+      "id": "nsdr",
+      "label": "NSDR / Yoga Nidra",
+      "category": "sleep",
+      "kind": "protocol",
+      "daily": true,
+      "hub": false,
+      "summary": "Non-Sleep Deep Rest. A guided, lying-down practice that restores energy without a full nap.",
+      "scienceRationale": "Following a guided script moves you into deep relaxation while awake. Huberman uses it to recover from poor sleep and to support learning when it follows a focused work bout.",
+      "actionableProtocol": "10 to 30 minutes lying down with a guided NSDR or yoga nidra audio.",
+      "actionPlan": {
+        "timing": "Afternoon, after learning, or if you wake at night",
+        "dosage": "10 to 30 min",
+        "frequency": "Daily or as needed",
+        "steps": [
+          "Lie down somewhere quiet.",
+          "Play a free NSDR or yoga nidra script.",
+          "Follow the breathing and body scan. Falling asleep is fine."
+        ]
+      },
+      "keywords": [
+        "non-sleep deep rest",
+        "nap",
+        "relaxation",
+        "rest"
+      ],
+      "episodes": [
+        {
+          "episodeId": "sleeptk",
+          "startSeconds": 2809,
+          "chapter": "Afternoons: Naps, Deep Relaxation (NSDR, Self-Hypnosis), Exercise & Body Temperature, Caffeine",
+          "clipSummary": "Naps, NSDR and self-hypnosis in the afternoon."
+        },
+        {
+          "episodeId": "focus",
+          "startSeconds": 4060,
+          "chapter": "Tool: Yoga Nidra, Non-Sleep Deep Rest (NSDR) & Defocus Periods",
+          "clipSummary": "Yoga nidra and NSDR as defocus periods."
+        },
+        {
+          "episodeId": "sleep3",
+          "startSeconds": 2430,
+          "chapter": "Neuroplasticity & Food/Chemicals/NSDR",
+          "clipSummary": "NSDR and neuroplasticity."
+        }
+      ],
+      "relatedNodes": [
+        "ultradian-focus",
+        "self-hypnosis",
+        "dopamine-baseline",
+        "neuroplasticity",
+        "sleep-quality",
+        "consistent-schedule",
+        "caffeine-cutoff"
+      ]
+    },
+    {
+      "id": "dopamine-baseline",
+      "label": "Dopamine Baseline",
+      "category": "focus",
+      "kind": "concept",
+      "daily": true,
+      "hub": true,
+      "summary": "The resting level of dopamine that sets your everyday drive and motivation.",
+      "scienceRationale": "Dopamine works as a baseline with peaks on top. After a large peak, the baseline temporarily drops, so the same activity feels less rewarding. Protecting the baseline matters more than chasing peaks.",
+      "actionableProtocol": "Support the baseline with sleep, light, movement and food, and be selective about stacking big peaks.",
+      "actionPlan": {
+        "timing": "All day",
+        "dosage": "Not applicable",
+        "frequency": "Daily",
+        "steps": [
+          "Cover the basics: sleep, morning light, exercise, protein.",
+          "Notice which activities you always pair with music, phone or stimulants.",
+          "Remove some of those extras some of the time."
+        ]
+      },
+      "keywords": [
+        "motivation",
+        "drive",
+        "reward",
+        "addiction",
+        "pleasure"
+      ],
+      "episodes": [
+        {
+          "episodeId": "dop",
+          "startSeconds": 2218,
+          "chapter": "Tool 3 Controlling Dopamine Peaks & Baselines",
+          "clipSummary": "Tool 3: controlling dopamine peaks and baselines."
+        },
+        {
+          "episodeId": "dop",
+          "startSeconds": 5325,
+          "chapter": "Tool 6 Stimulating Long-Lasting Increases in Baseline Dopamine",
+          "clipSummary": "Tool 6: long-lasting increases in baseline dopamine."
+        }
+      ],
+      "relatedNodes": [
+        "intermittent-rewards",
+        "cold-exposure",
+        "l-tyrosine",
+        "delayed-caffeine",
+        "ultradian-focus",
+        "habit-phases",
+        "morning-sunlight",
+        "dim-evening-light",
+        "nsdr",
+        "omega-3",
+        "limit-alcohol",
+        "social-connection"
+      ]
+    },
+    {
+      "id": "intermittent-rewards",
+      "label": "Intermittent Rewards",
+      "category": "focus",
+      "kind": "protocol",
+      "daily": false,
+      "hub": false,
+      "summary": "Vary how much extra stimulation you layer onto activities you enjoy, so they stay enjoyable.",
+      "scienceRationale": "Stacking music, caffeine and social media onto every workout raises the peak but also the dip that follows. Unpredictable rewards sustain motivation better than guaranteed ones.",
+      "actionableProtocol": "Flip a coin before a favorite activity. Tails means no extras today.",
+      "actionPlan": {
+        "timing": "Before activities you want to keep enjoying",
+        "dosage": "About half of sessions without extras",
+        "frequency": "Ongoing, at random",
+        "steps": [
+          "Pick one activity you often stack, such as training with music.",
+          "Flip a coin before you start.",
+          "Heads: bring the extra. Tails: leave it out."
+        ]
+      },
+      "keywords": [
+        "dopamine stacking",
+        "phone",
+        "music",
+        "motivation"
+      ],
+      "episodes": [
+        {
+          "episodeId": "dop",
+          "startSeconds": 4070,
+          "chapter": "Tool 5 Ensure Your Best (Healthy) Dopamine Release",
+          "clipSummary": "Tool 5: getting healthy dopamine release."
+        },
+        {
+          "episodeId": "dop",
+          "startSeconds": 5875,
+          "chapter": "Tool 7 Tuning Your Dopamine for Ongoing Motivation",
+          "clipSummary": "Tool 7: tuning dopamine for ongoing motivation."
+        }
+      ],
+      "relatedNodes": [
+        "resistance-training",
+        "habit-phases",
+        "dopamine-baseline"
+      ]
+    },
+    {
+      "id": "delayed-caffeine",
+      "label": "Delayed Morning Caffeine",
+      "category": "focus",
+      "kind": "protocol",
+      "daily": true,
+      "hub": false,
+      "summary": "Wait before the first coffee to smooth out the afternoon crash.",
+      "scienceRationale": "The idea is to let natural wake-up processes run first, so caffeine is not masking leftover sleepiness that returns later in the day.",
+      "actionableProtocol": "Wait 90 to 120 minutes after waking before caffeine.",
+      "actionPlan": {
+        "timing": "90 to 120 min after waking",
+        "dosage": "1 to 3 mg of caffeine per kg of body weight",
+        "frequency": "Daily, if you get an afternoon crash",
+        "steps": [
+          "Start with water and sunlight.",
+          "Push coffee back by 15 minutes every few days.",
+          "If you train early, caffeine before the workout is a reasonable exception."
+        ]
+      },
+      "caution": "Direct trial evidence for the delay itself is limited. Treat it as an experiment, and drop it if you feel no difference.",
+      "keywords": [
+        "coffee",
+        "caffeine",
+        "tea",
+        "yerba mate",
+        "energy",
+        "adenosine"
+      ],
+      "episodes": [
+        {
+          "episodeId": "sleeptk",
+          "startSeconds": 2098,
+          "chapter": "Timing Caffeine, “Afternoon Crash,” Exercise",
+          "clipSummary": "Timing caffeine and the afternoon crash."
+        },
+        {
+          "episodeId": "caf",
+          "startSeconds": 3224,
+          "chapter": "Tool: Delayed Caffeine Intake, Afternoon Crash & Sleep",
+          "clipSummary": "Delayed caffeine intake and sleep."
+        },
+        {
+          "episodeId": "caf",
+          "startSeconds": 2716,
+          "chapter": "Tool: Caffeine Dosage, Caffeine Adapted",
+          "clipSummary": "Finding a caffeine dose for your body weight."
+        }
+      ],
+      "relatedNodes": [
+        "electrolytes",
+        "theanine",
+        "ultradian-focus",
+        "morning-sunlight",
+        "caffeine-cutoff",
+        "dopamine-baseline"
+      ]
+    },
+    {
+      "id": "ultradian-focus",
+      "label": "90-Minute Focus Blocks",
+      "category": "focus",
+      "kind": "protocol",
+      "daily": true,
+      "hub": false,
+      "summary": "Work in single-task bouts of up to 90 minutes, then deliberately defocus.",
+      "scienceRationale": "Alertness tends to rise and fall in cycles of roughly 90 minutes. The first 5 to 10 minutes are a warm-up, and idle time afterward helps you recover for the next bout.",
+      "actionableProtocol": "One block of up to 90 minutes, followed by 10 to 30 minutes of defocus.",
+      "actionPlan": {
+        "timing": "When you feel most alert",
+        "dosage": "Up to 90 min work, 10 to 30 min rest",
+        "frequency": "1 to 3 blocks per day",
+        "steps": [
+          "Set a timer and choose one task.",
+          "Expect the first 5 to 10 minutes to feel scattered.",
+          "Afterward, do something undemanding, and keep the phone away."
+        ]
+      },
+      "keywords": [
+        "deep work",
+        "productivity",
+        "concentration",
+        "pomodoro",
+        "study"
+      ],
+      "episodes": [
+        {
+          "episodeId": "focus",
+          "startSeconds": 1574,
+          "chapter": "Tool: Ultradian Cycles: Warm-Up, Maintaining Focus & Deliberate Defocusing",
+          "clipSummary": "Ultradian cycles, warm-up and deliberate defocusing."
+        },
+        {
+          "episodeId": "focus",
+          "startSeconds": 1882,
+          "chapter": "How Many Daily Ultradian Cycles Can One Perform?",
+          "clipSummary": "How many cycles you can do per day."
+        },
+        {
+          "episodeId": "plast",
+          "startSeconds": 4320,
+          "chapter": "Ultra(dian) Focus",
+          "clipSummary": "Ultradian focus and learning."
+        }
+      ],
+      "relatedNodes": [
+        "visual-focus",
+        "binaural-beats",
+        "neuroplasticity",
+        "optic-flow-walk",
+        "nsdr",
+        "dopamine-baseline",
+        "delayed-caffeine"
+      ]
+    },
+    {
+      "id": "visual-focus",
+      "label": "Visual Focus Training",
+      "category": "focus",
+      "kind": "protocol",
+      "daily": true,
+      "hub": false,
+      "summary": "Use your eyes to steer your attention before you start work.",
+      "scienceRationale": "Mental focus tends to follow visual focus. Holding your gaze on one point engages the same alertness circuits you need for concentration.",
+      "actionableProtocol": "Hold your gaze on one point for 30 seconds to 3 minutes, then begin work.",
+      "actionPlan": {
+        "timing": "Right before focused work",
+        "dosage": "30 seconds to 3 min",
+        "frequency": "Daily or before each block",
+        "steps": [
+          "Pick a point at the same distance as your work.",
+          "Hold your gaze there for 30 seconds. Blinking is fine.",
+          "Add about 5 seconds per day, then go straight into the task."
+        ]
+      },
+      "keywords": [
+        "attention",
+        "adhd",
+        "concentration",
+        "gaze",
+        "eyes"
+      ],
+      "episodes": [
+        {
+          "episodeId": "focus",
+          "startSeconds": 4606,
+          "chapter": "Tool: Overt Visual Focus & Deliberate Gaze",
+          "clipSummary": "Overt visual focus and deliberate gaze."
+        },
+        {
+          "episodeId": "plast",
+          "startSeconds": 3400,
+          "chapter": "Seeing Your Way To Mental Focus",
+          "clipSummary": "Seeing your way to mental focus."
+        },
+        {
+          "episodeId": "adhd",
+          "startSeconds": 4970,
+          "chapter": "Blinking, Dopamine & Time Perception; & Focus Training",
+          "clipSummary": "Blinking, dopamine and focus training."
+        }
+      ],
+      "relatedNodes": [
+        "panoramic-vision",
+        "focus-meditation",
+        "ultradian-focus",
+        "alpha-gpc",
+        "self-hypnosis"
+      ]
+    },
+    {
+      "id": "binaural-beats",
+      "label": "40 Hz Binaural Beats",
+      "category": "focus",
+      "kind": "protocol",
+      "daily": false,
+      "hub": false,
+      "summary": "A short audio warm-up for concentration.",
+      "scienceRationale": "Playing slightly different tones to each ear creates a perceived beat. Some studies link the 40 Hz version to better focus, although effects vary between people.",
+      "actionableProtocol": "Listen to 40 Hz binaural beats for about 5 minutes before work.",
+      "actionPlan": {
+        "timing": "Right before a focus block",
+        "dosage": "About 5 min",
+        "frequency": "Some sessions, not every one",
+        "steps": [
+          "Use headphones, since each ear needs its own tone.",
+          "Play 40 Hz beats for about 5 minutes.",
+          "Turn them off, or switch to white noise, and start work."
+        ]
+      },
+      "keywords": [
+        "music",
+        "noise",
+        "audio",
+        "sound"
+      ],
+      "episodes": [
+        {
+          "episodeId": "focus",
+          "startSeconds": 1091,
+          "chapter": "Tool: Binaural Beats to Improve Concentration",
+          "clipSummary": "Binaural beats to improve concentration."
+        },
+        {
+          "episodeId": "focus",
+          "startSeconds": 1254,
+          "chapter": "Tool: White, Brown & Pink Noise, Transition to Focused State",
+          "clipSummary": "White, brown and pink noise."
+        }
+      ],
+      "relatedNodes": [
+        "ultradian-focus"
+      ]
+    },
+    {
+      "id": "focus-meditation",
+      "label": "13-Minute Meditation",
+      "category": "focus",
+      "kind": "protocol",
+      "daily": true,
+      "hub": false,
+      "summary": "A short daily breath-focused practice that trains your ability to refocus.",
+      "scienceRationale": "A study from Wendy Suzuki's lab used 13 minutes a day for eight weeks and reported gains in attention, memory and mood. The benefit comes from noticing drift and returning, not from perfect focus.",
+      "actionableProtocol": "13 minutes a day of breath-focused attention.",
+      "actionPlan": {
+        "timing": "Any time except close to bedtime",
+        "dosage": "About 13 min",
+        "frequency": "Daily, for at least 8 weeks",
+        "steps": [
+          "Sit or lie down and close your eyes.",
+          "Breathe through your nose and focus just behind your forehead.",
+          "Each time your mind drifts, bring it back. That is the exercise."
+        ]
+      },
+      "keywords": [
+        "mindfulness",
+        "meditate",
+        "attention",
+        "breath"
+      ],
+      "episodes": [
+        {
+          "episodeId": "focus",
+          "startSeconds": 3679,
+          "chapter": "Tool: Short Meditation & Improved Ability to Refocus",
+          "clipSummary": "Short meditation and the ability to refocus."
+        }
+      ],
+      "relatedNodes": [
+        "cyclic-sighing",
+        "visual-focus",
+        "box-breathing"
+      ]
+    },
+    {
+      "id": "habit-phases",
+      "label": "Phase-Based Habits",
+      "category": "focus",
+      "kind": "protocol",
+      "daily": true,
+      "hub": false,
+      "summary": "Match each habit to the time of day when your body makes it easiest.",
+      "scienceRationale": "In the first 8 hours after waking, alertness chemistry runs high, so hard habits meet less resistance. Later hours suit calmer habits, and sleep consolidates what you practiced.",
+      "actionableProtocol": "Hard habits 0 to 8 hours after waking, calmer ones 9 to 15 hours after.",
+      "actionPlan": {
+        "timing": "Phase 1: 0 to 8 h. Phase 2: 9 to 15 h. Phase 3: 16 to 24 h",
+        "dosage": "6 habits planned, 4 to 5 completed",
+        "frequency": "Daily for 21 days, then test",
+        "steps": [
+          "List six habits for the next 21 days.",
+          "Aim to complete four or five each day.",
+          "After 21 days, stop tracking and see which ones stuck."
+        ]
+      },
+      "keywords": [
+        "routine",
+        "discipline",
+        "21 day",
+        "behavior change"
+      ],
+      "episodes": [
+        {
+          "episodeId": "habit",
+          "startSeconds": 2296,
+          "chapter": "Tool 3: Phase-Based Habit Plan: Phase 1",
+          "clipSummary": "Phase 1 of the phase-based habit plan."
+        },
+        {
+          "episodeId": "habit",
+          "startSeconds": 4702,
+          "chapter": "Tool 5: The 21-Day Habit Installation & Testing System",
+          "clipSummary": "The 21-day habit installation system."
+        },
+        {
+          "episodeId": "habit",
+          "startSeconds": 1860,
+          "chapter": "Tool 2: Task Bracketing; Dorsolateral Striatum",
+          "clipSummary": "Task bracketing."
+        }
+      ],
+      "relatedNodes": [
+        "neuroplasticity",
+        "resistance-training",
+        "dopamine-baseline",
+        "intermittent-rewards"
+      ]
+    },
+    {
+      "id": "neuroplasticity",
+      "label": "Neuroplasticity",
+      "category": "focus",
+      "kind": "concept",
+      "daily": false,
+      "hub": true,
+      "summary": "The nervous system's ability to change with experience. Focus triggers it and sleep completes it.",
+      "scienceRationale": "Alertness and focused attention mark specific circuits for change. The rewiring itself happens later, mostly during sleep and deep rest.",
+      "actionableProtocol": "Focus hard, accept some agitation, then protect rest and sleep.",
+      "actionPlan": {
+        "timing": "Learning bout first, rest after",
+        "dosage": "One focused bout of up to 90 min",
+        "frequency": "On learning days",
+        "steps": [
+          "Get alert before you start.",
+          "Stay on one task, even if it feels frustrating.",
+          "Follow with NSDR and a good night of sleep."
+        ]
+      },
+      "keywords": [
+        "learning",
+        "memory",
+        "brain change",
+        "plasticity"
+      ],
+      "episodes": [
+        {
+          "episodeId": "plast",
+          "startSeconds": 2546,
+          "chapter": "The Chemical Trio For Massive Brain Change",
+          "clipSummary": "The chemistry behind large brain changes."
+        },
+        {
+          "episodeId": "plast",
+          "startSeconds": 4410,
+          "chapter": "When Real Change Occurs",
+          "clipSummary": "When real change occurs."
+        }
+      ],
+      "relatedNodes": [
+        "sleep-quality",
+        "alpha-gpc",
+        "nsdr",
+        "ultradian-focus",
+        "habit-phases",
+        "expressive-writing"
+      ]
+    },
+    {
+      "id": "resistance-training",
+      "label": "Hypertrophy Training",
+      "category": "fitness",
+      "kind": "protocol",
+      "daily": false,
+      "hub": true,
+      "summary": "Resistance training aimed at building or keeping muscle.",
+      "scienceRationale": "Muscle grows in response to tension, stress and some damage. A wide range of loads works when sets end close to failure, so weekly set count is one of the main levers.",
+      "actionableProtocol": "10 to 20 hard sets per muscle per week, most ending about 2 reps short of failure.",
+      "actionPlan": {
+        "timing": "Any time you can train consistently",
+        "dosage": "5 to 30 reps per set, 10 to 20 sets per muscle weekly",
+        "frequency": "Each muscle about twice per week",
+        "steps": [
+          "Pick safe exercises you can feel in the target muscle.",
+          "Stop most sets with 1 to 2 reps left in reserve.",
+          "Add a little load or volume over time."
+        ]
+      },
+      "keywords": [
+        "muscle",
+        "weights",
+        "lifting",
+        "gym",
+        "workout",
+        "strength"
+      ],
+      "episodes": [
+        {
+          "episodeId": "gstr",
+          "startSeconds": 14782,
+          "chapter": "Hypertrophy Training Protocols",
+          "clipSummary": "A recap of hypertrophy training protocols."
+        },
+        {
+          "episodeId": "muscle",
+          "startSeconds": 3265,
+          "chapter": "How Many Sets Per Week To Maintain Or To Grow Muscle & Get Stronger",
+          "clipSummary": "How many sets per week to maintain or grow."
+        },
+        {
+          "episodeId": "gstr",
+          "startSeconds": 12426,
+          "chapter": "Hypertrophy, Repetition & Rest Ranges, Muscle Failure, “Chaos Management”",
+          "clipSummary": "Repetition ranges, rest and failure."
+        }
+      ],
+      "relatedNodes": [
+        "creatine",
+        "protein-intake",
+        "strength-3x5",
+        "post-training-downshift",
+        "cold-exposure",
+        "sleep-quality",
+        "intermittent-rewards",
+        "habit-phases",
+        "palmar-cooling",
+        "galpin-hydration"
+      ]
+    },
+    {
+      "id": "strength-3x5",
+      "label": "3 to 5 Strength Method",
+      "category": "fitness",
+      "kind": "protocol",
+      "daily": false,
+      "hub": false,
+      "summary": "Andy Galpin's easy-to-remember template for strength and power.",
+      "scienceRationale": "Strength depends heavily on the nervous system, so it responds to heavy loads, low reps and long rests that keep every rep high in quality.",
+      "actionableProtocol": "3 to 5 exercises, 3 to 5 sets, 3 to 5 reps, 3 to 5 minutes rest, 3 to 5 days a week.",
+      "actionPlan": {
+        "timing": "When you are fresh, before cardio",
+        "dosage": "Heavy loads with full recovery between sets",
+        "frequency": "3 to 5 days per week",
+        "steps": [
+          "Warm up with progressively heavier sets.",
+          "Choose 3 to 5 compound lifts.",
+          "Rest fully, and add roughly 3 to 5 percent load per week while form holds."
+        ]
+      },
+      "keywords": [
+        "power",
+        "lifting",
+        "heavy",
+        "gym",
+        "galpin"
+      ],
+      "episodes": [
+        {
+          "episodeId": "gstr",
+          "startSeconds": 4373,
+          "chapter": "Tool: Speed & Power Training, “3 to 5” Approach, Periodization, Planning",
+          "clipSummary": "The 3 to 5 approach for speed and power."
+        },
+        {
+          "episodeId": "galpin",
+          "startSeconds": 4130,
+          "chapter": "Tools: Protocols for Strength Training, the 3 by 5 Concept",
+          "clipSummary": "Strength protocols and the 3 by 5 concept."
+        },
+        {
+          "episodeId": "tools",
+          "startSeconds": 1233,
+          "chapter": "Tool 2: Low Repetition Strength Training, 3 x 5 Protocol, Warm-Up Sets",
+          "clipSummary": "Using 3 x 5 in a weekly program."
+        }
+      ],
+      "relatedNodes": [
+        "creatine",
+        "resistance-training"
+      ]
+    },
+    {
+      "id": "zone-2-cardio",
+      "label": "Zone 2 Cardio",
+      "category": "fitness",
+      "kind": "protocol",
+      "daily": true,
+      "hub": true,
+      "summary": "Steady movement at a pace where you could still hold a conversation.",
+      "scienceRationale": "Long, easy efforts support heart, blood vessel and brain health with little recovery cost. They can be spread across the week or folded into daily life.",
+      "actionableProtocol": "150 to 200 minutes per week at a conversational pace.",
+      "actionPlan": {
+        "timing": "Any time, often outdoors",
+        "dosage": "150 to 200 min per week",
+        "frequency": "Spread across the week",
+        "steps": [
+          "Move at a pace where talking is possible but slightly harder.",
+          "Break it up: brisk walks, cycling, errands on foot.",
+          "Include one longer session of 30 minutes or more."
+        ]
+      },
+      "keywords": [
+        "running",
+        "walking",
+        "endurance",
+        "aerobic",
+        "cardio",
+        "longevity"
+      ],
+      "episodes": [
+        {
+          "episodeId": "tools",
+          "startSeconds": 813,
+          "chapter": "Tool 1: Zone 2 Cardio & Daily Activities",
+          "clipSummary": "Zone 2 cardio and daily activities."
+        },
+        {
+          "episodeId": "fit",
+          "startSeconds": 1417,
+          "chapter": "Day 1: Long Endurance Workout",
+          "clipSummary": "The long endurance day in the weekly template."
+        },
+        {
+          "episodeId": "gend",
+          "startSeconds": 12118,
+          "chapter": "Tool: Long Duration Endurance, Training, Circuits",
+          "clipSummary": "Long duration endurance training."
+        }
+      ],
+      "relatedNodes": [
+        "vo2-max-intervals",
+        "optic-flow-walk",
+        "exercise-snacks",
+        "sauna",
+        "galpin-hydration",
+        "stress-regulation"
+      ]
+    },
+    {
+      "id": "vo2-max-intervals",
+      "label": "High-Intensity Intervals",
+      "category": "fitness",
+      "kind": "protocol",
+      "daily": false,
+      "hub": false,
+      "summary": "Short, hard efforts that push heart rate near its maximum.",
+      "scienceRationale": "Working close to maximum heart rate improves how much oxygen you can deliver and use, which low-intensity work alone does not fully train.",
+      "actionableProtocol": "One or two weekly sessions that reach near-maximum heart rate.",
+      "actionPlan": {
+        "timing": "At least a day away from hard leg training",
+        "dosage": "5 to 10 min all-out, or repeated 20 to 60 second bouts",
+        "frequency": "1 to 2 times per week",
+        "steps": [
+          "Choose a movement you can do hard and safely, such as a bike.",
+          "Warm up for 5 to 10 minutes.",
+          "Do one long hard effort, or repeat short sprints with full recovery."
+        ]
+      },
+      "caution": "Get medical clearance before maximal effort if you have heart disease, symptoms or a long break from training.",
+      "keywords": [
+        "hiit",
+        "sprint",
+        "cardio",
+        "vo2",
+        "interval"
+      ],
+      "episodes": [
+        {
+          "episodeId": "gend",
+          "startSeconds": 11800,
+          "chapter": "Tool: Maximum Aerobic Output, Training & Modifiable Variables",
+          "clipSummary": "Training for maximum aerobic output."
+        },
+        {
+          "episodeId": "fit",
+          "startSeconds": 4528,
+          "chapter": "Day 6: High-Intensity Interval Training, Maximum Heart Rate",
+          "clipSummary": "The high-intensity interval day."
+        },
+        {
+          "episodeId": "endur",
+          "startSeconds": 4259,
+          "chapter": "Aerobic HIIT; 1:1 Work:Rest Ratio, Tapping Into All Energy Utilization Systems",
+          "clipSummary": "Aerobic intervals at a 1:1 work to rest ratio."
+        }
+      ],
+      "relatedNodes": [
+        "electrolytes",
+        "zone-2-cardio",
+        "stress-threshold"
+      ]
+    },
+    {
+      "id": "exercise-snacks",
+      "label": "Exercise Snacks",
+      "category": "fitness",
+      "kind": "protocol",
+      "daily": true,
+      "hub": false,
+      "summary": "Tiny bursts of hard movement scattered through the day.",
+      "scienceRationale": "Andy Galpin describes research in office workers who ran up about 60 stairs in around 20 seconds, every four hours or so. Small efforts still improved fitness and energy.",
+      "actionableProtocol": "About 20 seconds of hard stair climbing, every 4 hours.",
+      "actionPlan": {
+        "timing": "Morning, midday and before leaving work",
+        "dosage": "About 20 seconds per burst",
+        "frequency": "About 3 times per day",
+        "steps": [
+          "Find a flight of stairs, or use jumping jacks.",
+          "Go hard for 20 seconds while staying in control.",
+          "Repeat at lunch and at the end of the day."
+        ]
+      },
+      "keywords": [
+        "stairs",
+        "office",
+        "desk",
+        "short workout"
+      ],
+      "episodes": [
+        {
+          "episodeId": "gend",
+          "startSeconds": 450,
+          "chapter": "Tool: “Exercise Snacks”",
+          "clipSummary": "What exercise snacks are and how to use them."
+        },
+        {
+          "episodeId": "tools",
+          "startSeconds": 2609,
+          "chapter": "Tool 4: Exercise “Snacks”; Cardiovascular & Muscular Endurance",
+          "clipSummary": "Exercise snacks for cardio and muscular endurance."
+        }
+      ],
+      "relatedNodes": [
+        "zone-2-cardio"
+      ]
+    },
+    {
+      "id": "cold-exposure",
+      "label": "Deliberate Cold Exposure",
+      "category": "fitness",
+      "kind": "protocol",
+      "daily": false,
+      "hub": true,
+      "summary": "Cold showers or plunges used for mood, resilience and metabolism.",
+      "scienceRationale": "Cold causes a strong rise in adrenaline and a longer-lasting rise in dopamine, which many people feel as alertness and better mood. Staying calm in the cold also trains your response to stress.",
+      "actionableProtocol": "About 11 minutes per week in total, split into short sessions.",
+      "actionPlan": {
+        "timing": "Early in the day, and 4+ hours after lifting",
+        "dosage": "1 to 5 min per session, uncomfortable but safe",
+        "frequency": "2 to 4 sessions per week",
+        "steps": [
+          "Pick a temperature that makes you want to get out but is safe to stay in.",
+          "Start with 30 to 60 seconds and build up slowly.",
+          "For a metabolic effect, finish on cold and let yourself warm up naturally."
+        ]
+      },
+      "caution": "Never do breath-holds or hyperventilation in or near water. Check with a doctor first if you have a heart condition. Cold water immersion right after lifting may blunt muscle growth.",
+      "keywords": [
+        "cold plunge",
+        "ice bath",
+        "cold shower",
+        "cold water",
+        "soberg"
+      ],
+      "episodes": [
+        {
+          "episodeId": "cold",
+          "startSeconds": 2307,
+          "chapter": "Protocols for Cold Exposure",
+          "clipSummary": "Protocols for cold exposure."
+        },
+        {
+          "episodeId": "cold",
+          "startSeconds": 3622,
+          "chapter": "Cold Exposure for Dopamine, Mood & Focus",
+          "clipSummary": "Cold exposure for dopamine, mood and focus."
+        },
+        {
+          "episodeId": "cold",
+          "startSeconds": 5782,
+          "chapter": "Cold, Physical Performance, Inflammation",
+          "clipSummary": "Cold, performance and inflammation."
+        }
+      ],
+      "relatedNodes": [
+        "sauna",
+        "stress-threshold",
+        "morning-sunlight",
+        "palmar-cooling",
+        "dopamine-baseline",
+        "resistance-training"
+      ]
+    },
+    {
+      "id": "sauna",
+      "label": "Sauna & Heat Exposure",
+      "category": "fitness",
+      "kind": "protocol",
+      "daily": false,
+      "hub": false,
+      "summary": "Regular heat sessions linked to heart health, relaxation and recovery.",
+      "scienceRationale": "Heat raises heart rate and blood flow much like light cardio. In a Finnish cohort, more frequent sauna use was associated with fewer cardiovascular deaths. That is an association and does not prove cause.",
+      "actionableProtocol": "5 to 20 minutes at 80 to 100 °C (176 to 212 °F), 2 to 3 or more times a week.",
+      "actionPlan": {
+        "timing": "Later in the day, when cooling off afterward helps sleep",
+        "dosage": "5 to 20 min at 80 to 100 °C",
+        "frequency": "2 to 7 times per week",
+        "steps": [
+          "Start with 5 minutes and build up.",
+          "Drink at least 16 oz (475 ml) of water per 10 minutes of sauna.",
+          "Cool down gradually, then head to bed when ready."
+        ]
+      },
+      "caution": "Avoid sauna if pregnant, dehydrated or after drinking alcohol. Heat can temporarily lower sperm count.",
+      "keywords": [
+        "heat",
+        "hot tub",
+        "longevity",
+        "growth hormone"
+      ],
+      "episodes": [
+        {
+          "episodeId": "heat",
+          "startSeconds": 1590,
+          "chapter": "Protocols & Benefits of Deliberate Heat Exposure",
+          "clipSummary": "Protocols and benefits of deliberate heat."
+        },
+        {
+          "episodeId": "heat",
+          "startSeconds": 2017,
+          "chapter": "Tools & Conditions for Deliberate Heat Exposure",
+          "clipSummary": "Tools and conditions for heat exposure."
+        },
+        {
+          "episodeId": "heat",
+          "startSeconds": 4580,
+          "chapter": "Tool: Hydration & Sauna",
+          "clipSummary": "Hydration and sauna."
+        }
+      ],
+      "relatedNodes": [
+        "electrolytes",
+        "zone-2-cardio",
+        "cool-bedroom",
+        "cold-exposure"
+      ]
+    },
+    {
+      "id": "palmar-cooling",
+      "label": "Palm & Face Cooling",
+      "category": "fitness",
+      "kind": "protocol",
+      "daily": false,
+      "hub": false,
+      "summary": "Cool the palms, soles and upper face to bring core temperature down efficiently.",
+      "scienceRationale": "Hairless skin on these areas has special blood vessels that move heat out of the body quickly. Cooling them between efforts can extend how much work you can do.",
+      "actionableProtocol": "Hold something cool, not icy, in your palms between sets or efforts.",
+      "actionPlan": {
+        "timing": "Between sets or during endurance work",
+        "dosage": "1 to 3 min of cool contact",
+        "frequency": "When heat limits your training",
+        "steps": [
+          "Use a cool bottle or cloth, not ice.",
+          "Hold it in both palms while you rest.",
+          "If it is so cold that it numbs, warm it up a little."
+        ]
+      },
+      "caution": "This is a performance tool. Heat stroke is an emergency, so call for help.",
+      "keywords": [
+        "overheating",
+        "cooling",
+        "glabrous",
+        "recovery"
+      ],
+      "episodes": [
+        {
+          "episodeId": "cold",
+          "startSeconds": 6807,
+          "chapter": "Tool: Palmar Cooling & Endurance",
+          "clipSummary": "Palmar cooling and endurance."
+        },
+        {
+          "episodeId": "cold",
+          "startSeconds": 1121,
+          "chapter": "Tool: Quickly Decrease Core Body Temperature, Glabrous Skin",
+          "clipSummary": "Quickly lowering core temperature."
+        }
+      ],
+      "relatedNodes": [
+        "resistance-training",
+        "cold-exposure"
+      ]
+    },
+    {
+      "id": "post-training-downshift",
+      "label": "Post-Workout Downshift",
+      "category": "fitness",
+      "kind": "protocol",
+      "daily": false,
+      "hub": false,
+      "summary": "A short breathing cooldown to end every training session.",
+      "scienceRationale": "Shifting quickly out of a high-alert state appears to speed the start of recovery, so you are ready to train well again sooner.",
+      "actionableProtocol": "5 minutes of slow, exhale-heavy breathing right after training.",
+      "actionPlan": {
+        "timing": "Immediately after training",
+        "dosage": "About 5 min",
+        "frequency": "Every session",
+        "steps": [
+          "Lie down or sit against a wall.",
+          "Breathe slowly and make each exhale longer than the inhale.",
+          "Leave your phone alone until you finish."
+        ]
+      },
+      "keywords": [
+        "recovery",
+        "breathing",
+        "cooldown"
+      ],
+      "episodes": [
+        {
+          "episodeId": "muscle",
+          "startSeconds": 5563,
+          "chapter": "The Way To End Every Training Session. How To Breath Between Sets For Performance",
+          "clipSummary": "How to end every training session."
+        },
+        {
+          "episodeId": "endur",
+          "startSeconds": 6360,
+          "chapter": "Accelerating Recovery with 5 Minute Parasympathetic Down-Shift After Training",
+          "clipSummary": "A 5-minute downshift to speed recovery."
+        },
+        {
+          "episodeId": "fit",
+          "startSeconds": 6739,
+          "chapter": "Tool: Deliberate Slow Breathing & Recovery",
+          "clipSummary": "Deliberate slow breathing and recovery."
+        }
+      ],
+      "relatedNodes": [
+        "physiological-sigh",
+        "resistance-training"
+      ]
+    },
+    {
+      "id": "galpin-hydration",
+      "label": "Galpin Hydration Equation",
+      "category": "fitness",
+      "kind": "protocol",
+      "daily": false,
+      "hub": false,
+      "summary": "A simple formula for how much to drink while training.",
+      "scienceRationale": "Losing even a small share of body weight as sweat can reduce physical and mental performance. Steady sipping is absorbed better than large gulps.",
+      "actionableProtocol": "Body weight in pounds divided by 30 equals ounces every 15 to 20 minutes.",
+      "actionPlan": {
+        "timing": "During exercise",
+        "dosage": "About 2 ml per kg every 15 to 20 min",
+        "frequency": "Every training session",
+        "steps": [
+          "Divide your weight in pounds by 30.",
+          "Drink that many ounces every 15 to 20 minutes.",
+          "Sip steadily, and add electrolytes if you sweat a lot."
+        ]
+      },
+      "keywords": [
+        "water",
+        "hydration",
+        "drink",
+        "thirst",
+        "sweat"
+      ],
+      "episodes": [
+        {
+          "episodeId": "gnut",
+          "startSeconds": 2989,
+          "chapter": "Galpin Equation for Hydration & Exercise, Focus",
+          "clipSummary": "The Galpin equation for exercise and focus."
+        },
+        {
+          "episodeId": "galpin",
+          "startSeconds": 8195,
+          "chapter": "Hydration & the Galpin Equation, Sodium, Fasting",
+          "clipSummary": "Hydration, sodium and the equation."
+        },
+        {
+          "episodeId": "endur",
+          "startSeconds": 6095,
+          "chapter": "“The Galpin Equation”; Gastric Emptying Time, Adapting Hydration Mid-Training",
+          "clipSummary": "Adapting hydration mid-training."
+        }
+      ],
+      "relatedNodes": [
+        "electrolytes",
+        "zone-2-cardio",
+        "resistance-training"
+      ]
+    },
+    {
+      "id": "optic-flow-walk",
+      "label": "Daily Outdoor Walk",
+      "category": "fitness",
+      "kind": "protocol",
+      "daily": true,
+      "hub": false,
+      "summary": "Walking or moving through space, which calms the mind while you move.",
+      "scienceRationale": "As you move forward, the scene slides past your eyes. This optic flow is associated with quieter activity in brain areas involved in threat detection.",
+      "actionableProtocol": "Move through the world under your own power every day, without a screen.",
+      "actionPlan": {
+        "timing": "After meals or between work blocks",
+        "dosage": "10+ min",
+        "frequency": "Daily",
+        "steps": [
+          "Leave the phone in your pocket.",
+          "Let your gaze widen instead of fixing on one point.",
+          "Add a longer walk when stress is high."
+        ]
+      },
+      "keywords": [
+        "walk",
+        "walking",
+        "optic flow",
+        "anxiety",
+        "outside"
+      ],
+      "episodes": [
+        {
+          "episodeId": "vision",
+          "startSeconds": 3140,
+          "chapter": "Protocol 4: Self-Generated Optic Flow; Move Yourself Through Space Daily",
+          "clipSummary": "Self-generated optic flow: move through space daily."
+        },
+        {
+          "episodeId": "vision",
+          "startSeconds": 2930,
+          "chapter": "Protocol 3: Distance Viewing For 20min For Every 90 Minutes of “Close Viewing”",
+          "clipSummary": "Distance viewing after close work."
+        }
+      ],
+      "relatedNodes": [
+        "panoramic-vision",
+        "time-restricted-eating",
+        "sunset-light",
+        "ultradian-focus",
+        "zone-2-cardio"
+      ]
+    },
+    {
+      "id": "magnesium-threonate",
+      "label": "Magnesium L-Threonate",
+      "category": "supplements",
+      "kind": "supplement",
+      "daily": false,
+      "hub": false,
+      "summary": "Part of the show's sleep stack, taken to ease the transition into sleep.",
+      "scienceRationale": "This form is thought to reach the brain more readily than others. Many people report feeling drowsier, but human trials are still limited.",
+      "actionableProtocol": "145 mg, 30 to 60 minutes before bed.",
+      "actionPlan": {
+        "timing": "30 to 60 min before bed",
+        "dosage": "145 mg of magnesium threonate",
+        "frequency": "Nightly, or only as needed",
+        "steps": [
+          "Fix light, schedule and temperature first.",
+          "Add one supplement at a time, so you know what works.",
+          "Stop if it upsets your stomach."
+        ]
+      },
+      "caution": "About 5 percent of people get stomach upset. Ask a doctor first if you have kidney disease or take medication.",
+      "keywords": [
+        "magnesium",
+        "sleep stack",
+        "sleep cocktail",
+        "mineral"
+      ],
+      "episodes": [
+        {
+          "episodeId": "sleeptk",
+          "startSeconds": 4305,
+          "chapter": "Sleep Supplements: Magnesium Threonate, Apigenin & Theanine",
+          "clipSummary": "Magnesium threonate, apigenin and theanine."
+        },
+        {
+          "episodeId": "supp",
+          "startSeconds": 3052,
+          "chapter": "Supplements for Falling Asleep: Magnesium Threonate/Bisglycinate, Apigenin",
+          "clipSummary": "Supplements for falling asleep."
+        }
+      ],
+      "relatedNodes": [
+        "apigenin",
+        "theanine",
+        "sleep-quality"
+      ]
+    },
+    {
+      "id": "apigenin",
+      "label": "Apigenin",
+      "category": "supplements",
+      "kind": "supplement",
+      "daily": false,
+      "hub": false,
+      "summary": "A compound found in chamomile, used as part of the sleep stack.",
+      "scienceRationale": "It appears to act as a mild calming agent and may help quiet a busy mind at bedtime. Evidence in humans is limited.",
+      "actionableProtocol": "50 mg, 30 to 60 minutes before bed.",
+      "actionPlan": {
+        "timing": "30 to 60 min before bed",
+        "dosage": "50 mg",
+        "frequency": "Nightly, or only as needed",
+        "steps": [
+          "Try it on its own first.",
+          "Keep a simple note of sleep quality for a week.",
+          "Drop it if nothing changes."
+        ]
+      },
+      "caution": "Check with a doctor if you are pregnant or take blood thinners or sedatives.",
+      "keywords": [
+        "chamomile",
+        "sleep stack",
+        "sleep cocktail"
+      ],
+      "episodes": [
+        {
+          "episodeId": "sleeptk",
+          "startSeconds": 4305,
+          "chapter": "Sleep Supplements: Magnesium Threonate, Apigenin & Theanine",
+          "clipSummary": "Apigenin within the sleep stack."
+        },
+        {
+          "episodeId": "sleep3",
+          "startSeconds": 3730,
+          "chapter": "How Apigenin Works",
+          "clipSummary": "How apigenin works."
+        }
+      ],
+      "relatedNodes": [
+        "theanine",
+        "sleep-quality",
+        "magnesium-threonate"
+      ]
+    },
+    {
+      "id": "theanine",
+      "label": "L-Theanine",
+      "category": "supplements",
+      "kind": "supplement",
+      "daily": false,
+      "hub": false,
+      "summary": "An amino acid from tea, used for calm, for sleep and to soften caffeine jitters.",
+      "scienceRationale": "It promotes relaxation without strong sedation, which is why it appears both in the sleep stack and alongside caffeine.",
+      "actionableProtocol": "100 to 400 mg before bed, or a smaller dose with caffeine.",
+      "actionPlan": {
+        "timing": "30 to 60 min before bed, or with coffee",
+        "dosage": "100 to 400 mg",
+        "frequency": "As needed",
+        "steps": [
+          "Start with 100 mg.",
+          "For jitters, take it with your caffeine.",
+          "Skip it at night if your dreams become too vivid."
+        ]
+      },
+      "caution": "May cause vivid dreams. Best avoided if you have sleepwalking or night terrors.",
+      "keywords": [
+        "tea",
+        "jitters",
+        "caffeine",
+        "anxiety",
+        "sleep stack"
+      ],
+      "episodes": [
+        {
+          "episodeId": "caf",
+          "startSeconds": 4380,
+          "chapter": "Theanine: Effects & Dosage",
+          "clipSummary": "Theanine effects and dosage."
+        },
+        {
+          "episodeId": "stress",
+          "startSeconds": 4870,
+          "chapter": "L-Theanine For Stress Reduction and Task Completion Anxiety",
+          "clipSummary": "L-theanine for stress and task anxiety."
+        },
+        {
+          "episodeId": "supp",
+          "startSeconds": 2625,
+          "chapter": "Supplements to Support Sleep: Myo-Inositol, Theanine",
+          "clipSummary": "Theanine for sleep."
+        }
+      ],
+      "relatedNodes": [
+        "ashwagandha",
+        "caffeine-cutoff",
+        "sleep-quality",
+        "delayed-caffeine",
+        "magnesium-threonate",
+        "apigenin"
+      ]
+    },
+    {
+      "id": "melatonin-caution",
+      "label": "Melatonin: Use Caution",
+      "category": "supplements",
+      "kind": "concept",
+      "daily": false,
+      "hub": false,
+      "summary": "Why the show generally advises against melatonin as a routine sleep aid.",
+      "scienceRationale": "Typical pills contain far more than the body makes at night. Melatonin helps you fall asleep more than stay asleep, and it also interacts with other hormone systems.",
+      "actionableProtocol": "Try light, temperature and schedule first. Keep melatonin for special cases such as jet lag.",
+      "actionPlan": {
+        "timing": "Not a nightly default",
+        "dosage": "Common 1 to 3 mg pills far exceed natural levels",
+        "frequency": "Occasional at most",
+        "steps": [
+          "Dim the lights in the evening so your own melatonin can rise.",
+          "Look at the behavioral tools before any supplement.",
+          "If you already use it, talk to a clinician about your plan."
+        ]
+      },
+      "caution": "Do not stop a prescribed treatment, or give melatonin to a child, without medical advice.",
+      "keywords": [
+        "melatonin",
+        "hormone",
+        "jet lag"
+      ],
+      "episodes": [
+        {
+          "episodeId": "sleeptk",
+          "startSeconds": 4594,
+          "chapter": "Melatonin Supplementation (Caution)",
+          "clipSummary": "Caution on melatonin supplementation."
+        },
+        {
+          "episodeId": "sleep2",
+          "startSeconds": 1125,
+          "chapter": "(Pineal) Melatonin Warning",
+          "clipSummary": "A warning on melatonin."
+        },
+        {
+          "episodeId": "supp",
+          "startSeconds": 3355,
+          "chapter": "Melatonin Caution",
+          "clipSummary": "Melatonin in a supplement plan."
+        }
+      ],
+      "relatedNodes": [
+        "dim-evening-light",
+        "temperature-minimum",
+        "sleep-quality"
+      ]
+    },
+    {
+      "id": "creatine",
+      "label": "Creatine Monohydrate",
+      "category": "supplements",
+      "kind": "supplement",
+      "daily": true,
+      "hub": true,
+      "summary": "One of the best-studied supplements, used for strength and possibly for brain function.",
+      "scienceRationale": "Creatine helps cells recycle energy quickly during hard efforts. Evidence for strength and power is strong. Evidence for cognitive benefits is promising but smaller.",
+      "actionableProtocol": "3 to 5 g of creatine monohydrate every day.",
+      "actionPlan": {
+        "timing": "Any time of day",
+        "dosage": "3 to 5 g",
+        "frequency": "Daily",
+        "steps": [
+          "Choose plain creatine monohydrate.",
+          "Take it whenever you will remember it.",
+          "Skip the loading phase if you like. Levels build up over a few weeks."
+        ]
+      },
+      "caution": "Ask a doctor first if you have kidney disease. Early weight gain is mostly water.",
+      "keywords": [
+        "muscle",
+        "brain",
+        "supplement",
+        "powder"
+      ],
+      "episodes": [
+        {
+          "episodeId": "gnut",
+          "startSeconds": 316,
+          "chapter": "Creatine Supplementation, Muscle & Cognitive Function, Loading Phase",
+          "clipSummary": "Creatine for muscle and cognition, and the loading phase."
+        },
+        {
+          "episodeId": "focus",
+          "startSeconds": 5248,
+          "chapter": "Tool: Creatine Monohydrate",
+          "clipSummary": "Creatine as a focus tool."
+        },
+        {
+          "episodeId": "nutr",
+          "startSeconds": 1942,
+          "chapter": "Creatine for Cognition (Tool 5: 5g/day)",
+          "clipSummary": "Creatine for cognition: 5 g per day."
+        }
+      ],
+      "relatedNodes": [
+        "protein-intake",
+        "resistance-training",
+        "strength-3x5",
+        "omega-3"
+      ]
+    },
+    {
+      "id": "omega-3",
+      "label": "Omega-3 (EPA)",
+      "category": "supplements",
+      "kind": "supplement",
+      "daily": true,
+      "hub": false,
+      "summary": "Fatty acids from fish or algae that support mood and brain health.",
+      "scienceRationale": "Omega-3s are part of brain cell membranes. Several trials link intakes of at least 1 g of EPA per day to improvements in low mood, though results are mixed.",
+      "actionableProtocol": "1 to 3 g of EPA per day from food or supplements.",
+      "actionPlan": {
+        "timing": "With a meal",
+        "dosage": "1 to 3 g of EPA, not total fish oil",
+        "frequency": "Daily",
+        "steps": [
+          "Eat fatty fish a few times per week if you can.",
+          "Check the label for EPA content, not only total fish oil.",
+          "Store fish oil in the fridge."
+        ]
+      },
+      "caution": "High doses can affect bleeding and heart rhythm. Talk to a doctor if you take blood thinners or have atrial fibrillation.",
+      "keywords": [
+        "fish oil",
+        "epa",
+        "dha",
+        "mood",
+        "depression"
+      ],
+      "episodes": [
+        {
+          "episodeId": "nutr",
+          "startSeconds": 780,
+          "chapter": "Eating Fats for Brain Health, EFAs Phospholipids (Tool 1: 1-3g EPA Omega-3/day)",
+          "clipSummary": "Fats for brain health and the 1 to 3 g EPA target."
+        },
+        {
+          "episodeId": "mood",
+          "startSeconds": 3405,
+          "chapter": "Omega-3: Omega-6 Ratios, Fish Oil and Alleviating Depression",
+          "clipSummary": "Omega-3 ratios, fish oil and depression."
+        },
+        {
+          "episodeId": "focus",
+          "startSeconds": 5083,
+          "chapter": "Tool: Omega-3 Essential Fatty Acids",
+          "clipSummary": "Omega-3s as a focus tool."
+        }
+      ],
+      "relatedNodes": [
+        "fermented-foods",
+        "dopamine-baseline",
+        "creatine"
+      ]
+    },
+    {
+      "id": "alpha-gpc",
+      "label": "Alpha-GPC",
+      "category": "supplements",
+      "kind": "supplement",
+      "daily": false,
+      "hub": false,
+      "summary": "A choline source used occasionally before demanding mental or physical work.",
+      "scienceRationale": "It supplies raw material for acetylcholine, a brain chemical that sharpens attention during learning.",
+      "actionableProtocol": "300 to 600 mg before focused work, used occasionally.",
+      "actionPlan": {
+        "timing": "Shortly before work, early in the day",
+        "dosage": "300 mg (up to 600 mg)",
+        "frequency": "Occasional, not daily",
+        "steps": [
+          "Get choline from food first. Eggs are a good source.",
+          "Try 300 mg before an important session.",
+          "Avoid it late in the day."
+        ]
+      },
+      "caution": "An observational study linked long-term use with higher stroke risk. Avoid it if you have cardiovascular risk factors, unless your doctor agrees.",
+      "keywords": [
+        "choline",
+        "acetylcholine",
+        "nootropic",
+        "focus"
+      ],
+      "episodes": [
+        {
+          "episodeId": "focus",
+          "startSeconds": 5350,
+          "chapter": "Tool: Alpha-GPC & Acetylcholine, Increased Risk of Stroke? & Garlic",
+          "clipSummary": "Alpha-GPC, acetylcholine and stroke risk."
+        },
+        {
+          "episodeId": "nutr",
+          "startSeconds": 1335,
+          "chapter": "Choline, Egg Yolks (Tool 3: 1-2g/day Threshold)",
+          "clipSummary": "Choline and egg yolks."
+        },
+        {
+          "episodeId": "adhd",
+          "startSeconds": 6979,
+          "chapter": "Acetylcholine: Circuits Underlying Focus; Alpha-GPC",
+          "clipSummary": "Acetylcholine and focus circuits."
+        }
+      ],
+      "relatedNodes": [
+        "l-tyrosine",
+        "visual-focus",
+        "neuroplasticity"
+      ]
+    },
+    {
+      "id": "l-tyrosine",
+      "label": "L-Tyrosine",
+      "category": "supplements",
+      "kind": "supplement",
+      "daily": false,
+      "hub": false,
+      "summary": "An amino acid the body uses to make dopamine.",
+      "scienceRationale": "Raising tyrosine can briefly increase dopamine about 30 to 45 minutes after a dose. Because a dip can follow, it suits occasional use.",
+      "actionableProtocol": "500 mg before a demanding session, used sparingly.",
+      "actionPlan": {
+        "timing": "30 to 45 min before work",
+        "dosage": "500 to 1,000 mg",
+        "frequency": "Occasional",
+        "steps": [
+          "Start with the lowest dose.",
+          "Save it for days that matter.",
+          "Watch for a slump later and skip it if you get one."
+        ]
+      },
+      "caution": "Avoid with MAO inhibitors, thyroid medication or a history of mania or psychosis, unless a doctor approves.",
+      "keywords": [
+        "dopamine",
+        "nootropic",
+        "motivation",
+        "focus"
+      ],
+      "episodes": [
+        {
+          "episodeId": "dop",
+          "startSeconds": 7305,
+          "chapter": "Tool 11 L-Tyrosine: Dosages, Duration of Effects & Specificity",
+          "clipSummary": "Tool 11: dosages and duration of effects."
+        },
+        {
+          "episodeId": "mood",
+          "startSeconds": 1921,
+          "chapter": "L-Tyrosine, Dopamine, Motivation, Mood, & Movement",
+          "clipSummary": "Tyrosine, dopamine and motivation."
+        },
+        {
+          "episodeId": "focus",
+          "startSeconds": 5632,
+          "chapter": "Tool: L-Tyrosine Supplements & Food",
+          "clipSummary": "Tyrosine from supplements and food."
+        }
+      ],
+      "relatedNodes": [
+        "dopamine-baseline",
+        "alpha-gpc"
+      ]
+    },
+    {
+      "id": "ashwagandha",
+      "label": "Ashwagandha",
+      "category": "supplements",
+      "kind": "supplement",
+      "daily": false,
+      "hub": false,
+      "summary": "An herb used for short periods to lower stress and cortisol.",
+      "scienceRationale": "Several small trials report lower cortisol and less anxiety. Because cortisol should be high in the morning, Huberman suggests taking it later in the day.",
+      "actionableProtocol": "300 to 600 mg, late in the day, during stressful periods.",
+      "actionPlan": {
+        "timing": "Late afternoon or evening",
+        "dosage": "300 to 600 mg",
+        "frequency": "Short stretches, then a break",
+        "steps": [
+          "Address sleep, light and exercise first.",
+          "Use it only during a high-stress stretch.",
+          "Stop after a couple of weeks and reassess."
+        ]
+      },
+      "caution": "Rare liver injury has been reported. Avoid it in pregnancy, thyroid disease or liver disease.",
+      "keywords": [
+        "adaptogen",
+        "cortisol",
+        "stress",
+        "anxiety"
+      ],
+      "episodes": [
+        {
+          "episodeId": "cort",
+          "startSeconds": 6272,
+          "chapter": "Supplements to Reduce Cortisol, Ashwagandha, Apigenin, Magnesium",
+          "clipSummary": "Supplements that reduce cortisol."
+        },
+        {
+          "episodeId": "stress",
+          "startSeconds": 5010,
+          "chapter": "Ashwagandha: Can Powerfully Lower Anxiety And Cortisol",
+          "clipSummary": "Ashwagandha, anxiety and cortisol."
+        },
+        {
+          "episodeId": "supp",
+          "startSeconds": 4139,
+          "chapter": "Hormone Health: Shilajit, Ashwagandha, L-Carnitine, Maca Root",
+          "clipSummary": "Ashwagandha and hormone health."
+        }
+      ],
+      "relatedNodes": [
+        "stress-threshold",
+        "theanine",
+        "stress-regulation"
+      ]
+    },
+    {
+      "id": "electrolytes",
+      "label": "Morning Water & Electrolytes",
+      "category": "supplements",
+      "kind": "protocol",
+      "daily": true,
+      "hub": false,
+      "summary": "Rehydrate after waking, with some sodium if you need it.",
+      "scienceRationale": "You lose water overnight, and nerve cells rely on sodium, potassium and magnesium to signal. Mild dehydration can feel like fatigue or poor focus.",
+      "actionableProtocol": "Drink 16 to 32 oz of water soon after waking.",
+      "actionPlan": {
+        "timing": "Soon after waking, and around exercise",
+        "dosage": "16 to 32 oz (0.5 to 1 L) of water",
+        "frequency": "Daily",
+        "steps": [
+          "Put a full glass by the bed.",
+          "Drink it before coffee.",
+          "Add a pinch of salt if you sweat a lot and your blood pressure is healthy."
+        ]
+      },
+      "caution": "Do not add salt if you have high blood pressure, heart or kidney disease, unless your doctor agrees.",
+      "keywords": [
+        "salt",
+        "sodium",
+        "water",
+        "hydration",
+        "potassium"
+      ],
+      "episodes": [
+        {
+          "episodeId": "nutr",
+          "startSeconds": 1706,
+          "chapter": "Hydration & Electrolytes (Tool 4)",
+          "clipSummary": "Hydration and electrolytes for the brain."
+        },
+        {
+          "episodeId": "gnut",
+          "startSeconds": 2137,
+          "chapter": "Tool: Hydration, Caffeine & Electrolytes",
+          "clipSummary": "Hydration, caffeine and electrolytes."
+        },
+        {
+          "episodeId": "cort",
+          "startSeconds": 2504,
+          "chapter": "Increase Morning Cortisol, Tools: Hydration, Delaying Caffeine Intake",
+          "clipSummary": "Morning hydration and delayed caffeine."
+        }
+      ],
+      "relatedNodes": [
+        "morning-sunlight",
+        "delayed-caffeine",
+        "vo2-max-intervals",
+        "sauna",
+        "galpin-hydration"
+      ]
+    },
+    {
+      "id": "fermented-foods",
+      "label": "Fermented Foods",
+      "category": "supplements",
+      "kind": "protocol",
+      "daily": true,
+      "hub": false,
+      "summary": "Foods with live cultures that increase gut microbe diversity.",
+      "scienceRationale": "In a Stanford trial, people who ate more fermented foods gained microbiome diversity and had lower markers of inflammation. The high-fiber group did not show the same rise in diversity.",
+      "actionableProtocol": "Build toward 4 to 6 small servings a day.",
+      "actionPlan": {
+        "timing": "With meals",
+        "dosage": "4 to 6 servings, ramped up over about 4 weeks",
+        "frequency": "Daily",
+        "steps": [
+          "Start with one serving of yogurt, kefir, kimchi or sauerkraut.",
+          "Choose low-sugar, refrigerated products with live cultures.",
+          "Add a serving every week or so."
+        ]
+      },
+      "caution": "Introduce slowly to limit bloating. Ask a doctor first if your immune system is compromised.",
+      "keywords": [
+        "gut",
+        "microbiome",
+        "probiotic",
+        "kimchi",
+        "yogurt",
+        "kefir",
+        "inflammation"
+      ],
+      "episodes": [
+        {
+          "episodeId": "gut",
+          "startSeconds": 5029,
+          "chapter": "Foods to Enhance Microbiota Diversity; Fermented Foods",
+          "clipSummary": "Foods that enhance microbiota diversity."
+        },
+        {
+          "episodeId": "nutr",
+          "startSeconds": 3590,
+          "chapter": "Gut Neurons Controlling Food Preference: Neuropod Cells; (Tool 7: Fermented Foods)",
+          "clipSummary": "Gut neurons and fermented foods."
+        },
+        {
+          "episodeId": "alc",
+          "startSeconds": 3586,
+          "chapter": "Tool: Improving/Replenishing Gut Microbiome",
+          "clipSummary": "Replenishing the gut microbiome."
+        }
+      ],
+      "relatedNodes": [
+        "limit-alcohol",
+        "time-restricted-eating",
+        "omega-3"
+      ]
+    },
+    {
+      "id": "time-restricted-eating",
+      "label": "Time-Restricted Eating",
+      "category": "supplements",
+      "kind": "protocol",
+      "daily": true,
+      "hub": false,
+      "summary": "Eat within a consistent daily window and leave space before bed.",
+      "scienceRationale": "Regular meal timing helps align clocks in the liver and gut. For weight loss, total calories still matter most. The window mainly helps some people eat less.",
+      "actionableProtocol": "An 8 to 10 hour window, closing 2 to 3 hours before bed.",
+      "actionPlan": {
+        "timing": "Start 1+ hour after waking, end 2 to 3 hours before bed",
+        "dosage": "8 to 10 hour eating window",
+        "frequency": "Most days, at consistent times",
+        "steps": [
+          "Skip food for the first hour after waking.",
+          "Finish dinner 2 to 3 hours before bed.",
+          "Shift your window by about an hour a day until it fits."
+        ]
+      },
+      "caution": "Not suitable if you have a history of disordered eating, are pregnant or use glucose-lowering drugs, unless a clinician guides you.",
+      "keywords": [
+        "fasting",
+        "intermittent fasting",
+        "meal timing",
+        "fat loss",
+        "diet"
+      ],
+      "episodes": [
+        {
+          "episodeId": "fast",
+          "startSeconds": 2385,
+          "chapter": "Time Restricted Feeding Protocol: Rules",
+          "clipSummary": "Rules for time-restricted feeding."
+        },
+        {
+          "episodeId": "fast",
+          "startSeconds": 1785,
+          "chapter": "The Eight Hour Feeding Window",
+          "clipSummary": "Why the 8-hour window became popular."
+        },
+        {
+          "episodeId": "fast",
+          "startSeconds": 7872,
+          "chapter": "The Ideal Fasting Protocol",
+          "clipSummary": "The ideal fasting protocol."
+        }
+      ],
+      "relatedNodes": [
+        "protein-intake",
+        "sleep-quality",
+        "circadian-rhythm",
+        "optic-flow-walk",
+        "fermented-foods"
+      ]
+    },
+    {
+      "id": "protein-intake",
+      "label": "Daily Protein Target",
+      "category": "supplements",
+      "kind": "protocol",
+      "daily": true,
+      "hub": false,
+      "summary": "Eat enough protein to support muscle, recovery and fullness.",
+      "scienceRationale": "Protein supplies amino acids for muscle repair. Guests including Layne Norton and Andy Galpin give similar ranges, and the daily total matters more than exact timing.",
+      "actionableProtocol": "1.6 to 2.2 g per kg of body weight per day (up to about 1 g per lb).",
+      "actionPlan": {
+        "timing": "Spread across meals",
+        "dosage": "1.6 to 2.2 g per kg per day",
+        "frequency": "Daily",
+        "steps": [
+          "Multiply your weight in kg by 1.6 to get a starting target.",
+          "Put a quality protein source in every meal.",
+          "Use a protein powder only to fill gaps."
+        ]
+      },
+      "caution": "Ask a doctor first if you have kidney disease.",
+      "keywords": [
+        "whey",
+        "leucine",
+        "nutrition",
+        "diet",
+        "muscle"
+      ],
+      "episodes": [
+        {
+          "episodeId": "gstr",
+          "startSeconds": 16001,
+          "chapter": "Nutrition, Timing & Strength/Hypertrophy; Creatine",
+          "clipSummary": "Nutrition and timing for strength and growth."
+        },
+        {
+          "episodeId": "supp",
+          "startSeconds": 6445,
+          "chapter": "Food-Mimic Supplements, Protein",
+          "clipSummary": "Food-mimic supplements and protein."
+        },
+        {
+          "episodeId": "muscle",
+          "startSeconds": 6720,
+          "chapter": "Nutrition: Protein Density: Leucine Thresholds; Meal Frequency",
+          "clipSummary": "Protein density, leucine and meal frequency."
+        }
+      ],
+      "relatedNodes": [
+        "resistance-training",
+        "creatine",
+        "time-restricted-eating"
+      ]
+    },
+    {
+      "id": "limit-alcohol",
+      "label": "Limit Alcohol",
+      "category": "supplements",
+      "kind": "protocol",
+      "daily": false,
+      "hub": false,
+      "summary": "Less is better, and none is best for sleep and brain health.",
+      "scienceRationale": "Even one drink disrupts deep and REM sleep. A large brain-imaging study also linked one to two drinks per day with a thinner cortex.",
+      "actionableProtocol": "Keep intake as low as you can, and avoid it close to bedtime.",
+      "actionPlan": {
+        "timing": "If you drink, do it well before bed",
+        "dosage": "Zero is the healthiest dose discussed",
+        "frequency": "Every week",
+        "steps": [
+          "Track how many drinks you have in a typical week.",
+          "Swap weeknight drinks for something alcohol-free.",
+          "Compare your sleep on nights with and without alcohol."
+        ]
+      },
+      "caution": "If you drink heavily every day, do not stop suddenly. Withdrawal can be dangerous, so get medical help.",
+      "keywords": [
+        "drinking",
+        "wine",
+        "beer",
+        "hangover"
+      ],
+      "episodes": [
+        {
+          "episodeId": "alc",
+          "startSeconds": 3865,
+          "chapter": "Hangover: Alcohol & Sleep, Anxiety, Headache",
+          "clipSummary": "Alcohol, sleep, anxiety and hangovers."
+        },
+        {
+          "episodeId": "alc",
+          "startSeconds": 199,
+          "chapter": "Low to Moderate Alcohol Consumption & Neurodegeneration",
+          "clipSummary": "Low to moderate drinking and the brain."
+        },
+        {
+          "episodeId": "sleeptk",
+          "startSeconds": 4180,
+          "chapter": "Alcohol, THC & Reduced Sleep Quality; CBD, Anxiety & Falling Asleep",
+          "clipSummary": "Alcohol, THC and sleep quality."
+        }
+      ],
+      "relatedNodes": [
+        "dopamine-baseline",
+        "sleep-quality",
+        "fermented-foods"
+      ]
+    },
+    {
+      "id": "stress-regulation",
+      "label": "Stress Regulation",
+      "category": "mental",
+      "kind": "concept",
+      "daily": true,
+      "hub": true,
+      "summary": "The skill of shifting between alert and calm on purpose.",
+      "scienceRationale": "Stress is a whole-body state, so changing the body through breathing or vision often works faster than trying to think your way out. Short bursts of stress can help. Long-term stress is what causes harm.",
+      "actionableProtocol": "Use one tool for the moment, one for your threshold and one for the long term.",
+      "actionPlan": {
+        "timing": "In the moment, weekly and long term",
+        "dosage": "Not applicable",
+        "frequency": "Daily",
+        "steps": [
+          "In the moment: use a physiological sigh.",
+          "To raise your threshold: practice staying calm under safe stress.",
+          "Long term: protect sleep, exercise and close relationships."
+        ]
+      },
+      "keywords": [
+        "anxiety",
+        "calm",
+        "cortisol",
+        "burnout"
+      ],
+      "episodes": [
+        {
+          "episodeId": "stress",
+          "startSeconds": 1268,
+          "chapter": "Tools to Actually Control Stress: Reduce Alertness or Increase Calm",
+          "clipSummary": "Tools that actually control stress."
+        },
+        {
+          "episodeId": "stress",
+          "startSeconds": 2439,
+          "chapter": "The 3 Types of Stress: Short, Medium and Long-Term",
+          "clipSummary": "Short, medium and long-term stress."
+        },
+        {
+          "episodeId": "mental",
+          "startSeconds": 2400,
+          "chapter": "Pillar #6: Stress Control; Physiological Sigh",
+          "clipSummary": "Stress control as a pillar of mental health."
+        }
+      ],
+      "relatedNodes": [
+        "physiological-sigh",
+        "cyclic-sighing",
+        "stress-threshold",
+        "panoramic-vision",
+        "social-connection",
+        "self-hypnosis",
+        "sleep-quality",
+        "ashwagandha",
+        "box-breathing",
+        "zone-2-cardio",
+        "gratitude",
+        "expressive-writing"
+      ]
+    },
+    {
+      "id": "physiological-sigh",
+      "label": "Physiological Sigh",
+      "category": "mental",
+      "kind": "protocol",
+      "daily": true,
+      "hub": true,
+      "summary": "Two inhales through the nose, then one long exhale. The quickest calm-down tool on the show.",
+      "scienceRationale": "The second inhale reopens collapsed air sacs in the lungs, which helps clear carbon dioxide. The long exhale then slows the heart.",
+      "actionableProtocol": "Double inhale through the nose, long exhale through the mouth, 1 to 3 times.",
+      "actionPlan": {
+        "timing": "The moment you feel stressed",
+        "dosage": "1 to 3 breaths",
+        "frequency": "As needed",
+        "steps": [
+          "Take a deep inhale through your nose.",
+          "Add a second, short inhale on top.",
+          "Exhale slowly through your mouth until your lungs are empty."
+        ]
+      },
+      "keywords": [
+        "breathing",
+        "breathwork",
+        "anxiety",
+        "panic",
+        "calm"
+      ],
+      "episodes": [
+        {
+          "episodeId": "stress",
+          "startSeconds": 1455,
+          "chapter": "The Fastest Way to Reduce Stress In Real Time: “Respiratory Sinus Arrhythmia”",
+          "clipSummary": "The fastest way to reduce stress in real time."
+        },
+        {
+          "episodeId": "breath",
+          "startSeconds": 5636,
+          "chapter": "Tool: Physiological Sighing & Exercise Side Cramp",
+          "clipSummary": "Physiological sighs and side cramps."
+        },
+        {
+          "episodeId": "mental",
+          "startSeconds": 2400,
+          "chapter": "Pillar #6: Stress Control; Physiological Sigh",
+          "clipSummary": "The sigh as a go-to stress tool."
+        }
+      ],
+      "relatedNodes": [
+        "cyclic-sighing",
+        "box-breathing",
+        "post-training-downshift",
+        "stress-regulation"
+      ]
+    },
+    {
+      "id": "cyclic-sighing",
+      "label": "5-Minute Cyclic Sighing",
+      "category": "mental",
+      "kind": "protocol",
+      "daily": true,
+      "hub": false,
+      "summary": "Repeated physiological sighs, done as a short daily practice.",
+      "scienceRationale": "A Stanford study compared five minutes a day of breathwork with meditation for about a month. Breathwork reduced stress more, and cyclic sighing did best for mood.",
+      "actionableProtocol": "Repeat physiological sighs for 5 minutes a day.",
+      "actionPlan": {
+        "timing": "Any time of day",
+        "dosage": "5 min",
+        "frequency": "Daily for about a month",
+        "steps": [
+          "Set a timer for 5 minutes.",
+          "Take a double inhale through the nose, then a long exhale.",
+          "Keep an easy rhythm, and stop if you feel dizzy."
+        ]
+      },
+      "keywords": [
+        "breathing",
+        "breathwork",
+        "anxiety",
+        "mood"
+      ],
+      "episodes": [
+        {
+          "episodeId": "breath",
+          "startSeconds": 4959,
+          "chapter": "Tool: Breathwork & Stress Reduction; Cyclic Sighing",
+          "clipSummary": "Breathwork, stress reduction and cyclic sighing."
+        },
+        {
+          "episodeId": "stress",
+          "startSeconds": 2210,
+          "chapter": "Cyclic Sighing For Calm and Sleep Induction",
+          "clipSummary": "Cyclic sighing for calm and sleep."
+        }
+      ],
+      "relatedNodes": [
+        "sleep-quality",
+        "focus-meditation",
+        "stress-regulation",
+        "physiological-sigh"
+      ]
+    },
+    {
+      "id": "box-breathing",
+      "label": "Box Breathing",
+      "category": "mental",
+      "kind": "protocol",
+      "daily": false,
+      "hub": false,
+      "summary": "Equal inhale, hold, exhale and hold, matched to your own capacity.",
+      "scienceRationale": "It strengthens control of the diaphragm and builds tolerance for carbon dioxide, which can lead to slower, calmer breathing at rest.",
+      "actionableProtocol": "2 to 3 minutes of equal-length breathing, with counts set by a simple test.",
+      "actionPlan": {
+        "timing": "Any calm moment",
+        "dosage": "2 to 3 min, with 3 to 10 seconds per side",
+        "frequency": "Once or twice per week",
+        "steps": [
+          "Inhale fully, then time how long you can slowly exhale.",
+          "Under 20 seconds: use 3-second sides. 25 to 45: use 5 to 6. Over 50: use 8 to 10.",
+          "Breathe in, hold, out, hold for 2 to 3 minutes."
+        ]
+      },
+      "caution": "Do this seated on dry land, never in water or while driving.",
+      "keywords": [
+        "breathing",
+        "breathwork",
+        "co2",
+        "calm"
+      ],
+      "episodes": [
+        {
+          "episodeId": "breath",
+          "startSeconds": 4184,
+          "chapter": "Tool: Train Healthy Breathing, Carbon Dioxide Tolerance Test & Box Breathing",
+          "clipSummary": "The carbon dioxide tolerance test and box breathing."
+        }
+      ],
+      "relatedNodes": [
+        "focus-meditation",
+        "stress-regulation",
+        "physiological-sigh"
+      ]
+    },
+    {
+      "id": "panoramic-vision",
+      "label": "Panoramic Vision",
+      "category": "mental",
+      "kind": "protocol",
+      "daily": true,
+      "hub": false,
+      "summary": "Relax your gaze to take in the whole scene, and your mind tends to follow.",
+      "scienceRationale": "Stress narrows vision like a tunnel. Deliberately widening it signals calm to the brainstem, even while your body is working hard.",
+      "actionableProtocol": "Soften your gaze and take in the edges of the scene for a minute or two.",
+      "actionPlan": {
+        "timing": "During stress, hard exercise or breaks",
+        "dosage": "1 to 2 min",
+        "frequency": "As needed",
+        "steps": [
+          "Keep your head still and your eyes relaxed.",
+          "Notice the sides, floor and ceiling all at once.",
+          "Let it hold while you breathe out slowly."
+        ]
+      },
+      "keywords": [
+        "vision",
+        "eyes",
+        "anxiety",
+        "gaze",
+        "calm"
+      ],
+      "episodes": [
+        {
+          "episodeId": "stress",
+          "startSeconds": 3590,
+          "chapter": "Use Vision to Calm the Mind When the Body Is Agitated",
+          "clipSummary": "Using vision to calm the mind when the body is agitated."
+        }
+      ],
+      "relatedNodes": [
+        "stress-threshold",
+        "visual-focus",
+        "optic-flow-walk",
+        "stress-regulation"
+      ]
+    },
+    {
+      "id": "stress-threshold",
+      "label": "Raise Your Stress Threshold",
+      "category": "mental",
+      "kind": "protocol",
+      "daily": false,
+      "hub": false,
+      "summary": "Practice staying calm on purpose while your body is stressed.",
+      "scienceRationale": "Safely raising adrenaline and keeping the mind steady teaches you to handle larger stressors without feeling overwhelmed.",
+      "actionableProtocol": "Once a week, use cold or hard exercise to practice calm under stress.",
+      "actionPlan": {
+        "timing": "Weekly",
+        "dosage": "1 to 3 min of safe discomfort",
+        "frequency": "About once per week",
+        "steps": [
+          "Choose a safe stressor, such as a cold shower or bike sprint.",
+          "When the urge to quit hits, relax your face and widen your gaze.",
+          "Stay a little longer, then recover fully."
+        ]
+      },
+      "keywords": [
+        "resilience",
+        "grit",
+        "inoculation",
+        "adrenaline"
+      ],
+      "episodes": [
+        {
+          "episodeId": "mental",
+          "startSeconds": 2740,
+          "chapter": "Tool: Raise Stress Threshold, Deliberate Cold Exposure",
+          "clipSummary": "Raising your stress threshold with cold exposure."
+        },
+        {
+          "episodeId": "stress",
+          "startSeconds": 3430,
+          "chapter": "Stress Inoculation Tools: Separating Mind & Body, On Purpose",
+          "clipSummary": "Stress inoculation tools."
+        }
+      ],
+      "relatedNodes": [
+        "vo2-max-intervals",
+        "cold-exposure",
+        "ashwagandha",
+        "stress-regulation",
+        "panoramic-vision"
+      ]
+    },
+    {
+      "id": "gratitude",
+      "label": "Story-Based Gratitude",
+      "category": "mental",
+      "kind": "protocol",
+      "daily": false,
+      "hub": false,
+      "summary": "Go beyond lists by revisiting a real moment of thanks.",
+      "scienceRationale": "The strongest effects appear when you receive thanks, or connect with a story of someone who did. Listing things you are grateful for appears less effective.",
+      "actionableProtocol": "1 to 5 minutes, about 3 times a week, using one real story.",
+      "actionPlan": {
+        "timing": "Any time of day",
+        "dosage": "1 to 5 min",
+        "frequency": "About 3 times per week",
+        "steps": [
+          "Choose a time someone thanked you, or a story that moved you.",
+          "Write three or four short cues to bring it back.",
+          "Read the cues and stay with the feeling for a minute or more."
+        ]
+      },
+      "keywords": [
+        "thankful",
+        "happiness",
+        "mood",
+        "journal"
+      ],
+      "episodes": [
+        {
+          "episodeId": "grat",
+          "startSeconds": 4730,
+          "chapter": "The Best Gratitude Practices: & How To, My Protocol",
+          "clipSummary": "The best gratitude practices and how to do them."
+        },
+        {
+          "episodeId": "grat",
+          "startSeconds": 3780,
+          "chapter": "5 Minutes (Is More Than Enough), 3X Weekly, Timing Each Day",
+          "clipSummary": "Why 5 minutes, 3 times weekly, is enough."
+        },
+        {
+          "episodeId": "grat",
+          "startSeconds": 2095,
+          "chapter": "Key Features of Effective Gratitude Practices: Receiving Thanks & Story",
+          "clipSummary": "Receiving thanks and the power of story."
+        }
+      ],
+      "relatedNodes": [
+        "social-connection",
+        "expressive-writing",
+        "stress-regulation"
+      ]
+    },
+    {
+      "id": "expressive-writing",
+      "label": "Expressive Writing",
+      "category": "mental",
+      "kind": "protocol",
+      "daily": false,
+      "hub": false,
+      "summary": "A structured four-session journaling method for processing hard experiences.",
+      "scienceRationale": "Based on James Pennebaker's research, writing honestly about a difficult event over several sessions has been linked to better mental and physical health.",
+      "actionableProtocol": "Write for 15 to 30 minutes about the same event, on 4 occasions.",
+      "actionPlan": {
+        "timing": "When you have quiet time afterward",
+        "dosage": "15 to 30 min per session",
+        "frequency": "4 sessions, on consecutive days or weekly",
+        "steps": [
+          "Pick one difficult experience you feel able to face.",
+          "Write without stopping: facts, feelings and links to your life now.",
+          "Take 5 to 15 minutes to settle afterward.",
+          "Repeat with the same event three more times."
+        ]
+      },
+      "caution": "This can stir up strong emotions. Stop if it feels overwhelming, and work with a professional on severe trauma.",
+      "keywords": [
+        "journaling",
+        "journal",
+        "trauma",
+        "writing",
+        "therapy"
+      ],
+      "episodes": [
+        {
+          "episodeId": "journal",
+          "startSeconds": 685,
+          "chapter": "Tool: Expressive Writing",
+          "clipSummary": "How expressive writing works."
+        },
+        {
+          "episodeId": "journal",
+          "startSeconds": 1080,
+          "chapter": "Tool: Consecutive Writing Bouts; Trauma Definition",
+          "clipSummary": "Consecutive writing bouts."
+        },
+        {
+          "episodeId": "journal",
+          "startSeconds": 5201,
+          "chapter": "Expressive Writing Protocol & Benefits",
+          "clipSummary": "A recap of the protocol and its benefits."
+        }
+      ],
+      "relatedNodes": [
+        "stress-regulation",
+        "neuroplasticity",
+        "gratitude"
+      ]
+    },
+    {
+      "id": "self-hypnosis",
+      "label": "Self-Hypnosis",
+      "category": "mental",
+      "kind": "protocol",
+      "daily": false,
+      "hub": false,
+      "summary": "Short guided sessions that combine deep relaxation with narrow focus.",
+      "scienceRationale": "Psychiatrist David Spiegel describes hypnosis as highly focused attention with less self-monitoring. Clinical research supports it for pain, stress and some sleep problems.",
+      "actionableProtocol": "A guided session of about 10 to 15 minutes, with 1 to 2 minute refreshers.",
+      "actionPlan": {
+        "timing": "Before sleep, before a challenge or during a break",
+        "dosage": "10 to 15 min, or 1 to 2 min refreshers",
+        "frequency": "A few times per week",
+        "steps": [
+          "Use a clinician-designed audio session.",
+          "Set one goal, such as sleep or focus.",
+          "Repeat short refreshers on busy days."
+        ]
+      },
+      "keywords": [
+        "hypnosis",
+        "reveri",
+        "relaxation",
+        "pain"
+      ],
+      "episodes": [
+        {
+          "episodeId": "hyp",
+          "startSeconds": 3007,
+          "chapter": "Self-directed Hypnosis, Reveri",
+          "clipSummary": "Self-directed hypnosis and Reveri."
+        },
+        {
+          "episodeId": "hyp",
+          "startSeconds": 1702,
+          "chapter": "Hypnosis for Stress & Sleep",
+          "clipSummary": "Hypnosis for stress and sleep."
+        },
+        {
+          "episodeId": "focus",
+          "startSeconds": 4333,
+          "chapter": "Tool: Hypnosis & Focus/Deep Relaxation States",
+          "clipSummary": "Hypnosis for focus and deep relaxation."
+        }
+      ],
+      "relatedNodes": [
+        "sleep-quality",
+        "visual-focus",
+        "nsdr",
+        "stress-regulation"
+      ]
+    },
+    {
+      "id": "social-connection",
+      "label": "Social Connection",
+      "category": "mental",
+      "kind": "protocol",
+      "daily": true,
+      "hub": false,
+      "summary": "Regular, present time with people. It is one of the strongest supports for wellbeing.",
+      "scienceRationale": "Close relationships and brief friendly contact both lift mood. Being present matters more than constant eye contact, which naturally comes and goes in good conversation.",
+      "actionableProtocol": "Make time for one phone-free interaction every day.",
+      "actionPlan": {
+        "timing": "Any time of day",
+        "dosage": "One real conversation",
+        "frequency": "Daily",
+        "steps": [
+          "Say hello to someone you see regularly.",
+          "Put your phone out of sight during a conversation.",
+          "Plan one longer meetup each week."
+        ]
+      },
+      "keywords": [
+        "friends",
+        "loneliness",
+        "relationships",
+        "oxytocin",
+        "happiness"
+      ],
+      "episodes": [
+        {
+          "episodeId": "happy",
+          "startSeconds": 5980,
+          "chapter": "Tool: Quality Social Connection",
+          "clipSummary": "What quality social connection looks like."
+        },
+        {
+          "episodeId": "mental",
+          "startSeconds": 2091,
+          "chapter": "Pillar #5: Social Connection",
+          "clipSummary": "Social connection as a pillar of mental health."
+        },
+        {
+          "episodeId": "bond",
+          "startSeconds": 2705,
+          "chapter": "Tools for Social Bonds: Merging Physiologies; Story",
+          "clipSummary": "Tools for social bonds."
+        }
+      ],
+      "relatedNodes": [
+        "dopamine-baseline",
+        "stress-regulation",
+        "gratitude"
+      ]
+    }
+  ]
+}
